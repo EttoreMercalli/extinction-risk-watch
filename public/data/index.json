@@ -3,56 +3,56 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-11-28T15:22:52.352812+00:00",
+    "generated_at": "2026-11-29T15:25:04.725471+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
     "effective_expected_years": 482.0,
-    "effective_expected_days": 176039,
+    "effective_expected_days": 176037,
     "future_potential_lost_pct": 99.76,
-    "daily_delta_days_vs_norm": -31423
+    "daily_delta_days_vs_norm": -31425
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.0029884299892908306,
+      "probability": 0.002988452858924795,
       "percentage_str": "0.299%",
       "odds_str": "1 su 335",
-      "delta_vs_baseline": 0.00045823243663578594,
+      "delta_vs_baseline": 0.0004582553062697503,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.020389449743866805,
+      "probability": 0.020389565316088376,
       "percentage_str": "2.04%",
       "odds_str": "1 su 49",
-      "delta_vs_baseline": 0.003004205788609604,
+      "delta_vs_baseline": 0.0030043213608311747,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.05825862197400633,
+      "probability": 0.05825885037487177,
       "percentage_str": "5.83%",
       "odds_str": "1 su 17",
-      "delta_vs_baseline": 0.008570597980872674,
+      "delta_vs_baseline": 0.008570826381738117,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.15101604114074418,
+      "probability": 0.15101710797497825,
       "percentage_str": "15.10%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": 0.02123051938487497,
+      "delta_vs_baseline": 0.021231586219109033,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.18624893458310388,
-      "percentage_str": "18.62%",
+      "probability": 0.18625094420086807,
+      "percentage_str": "18.63%",
       "odds_str": "1 su 5",
-      "delta_vs_baseline": 0.02554172296649926,
+      "delta_vs_baseline": 0.025543732584263457,
       "risk_tier": "ELEVATO"
     }
   },
@@ -97,20 +97,20 @@
       "prob_10y": 0.0001,
       "prob_50y": 0.0007,
       "prob_100y": 0.0012,
-      "percentile_driver": 0.834,
+      "percentile_driver": 0.835,
       "status_label": "PRESSIONE COSTANTE"
     },
     "cosmic": {
       "category_id": "cosmic",
       "category_name": "Rischi Naturali e Cosmici",
       "baseline_100y": 0.0001,
-      "modulator": 0.983,
+      "modulator": 1.006,
       "prob_1y": 1e-06,
-      "prob_5y": 0.0,
+      "prob_5y": 1e-05,
       "prob_10y": 1e-05,
-      "prob_50y": 0.0,
+      "prob_50y": 0.0001,
       "prob_100y": 0.0001,
-      "percentile_driver": 0.444,
+      "percentile_driver": 0.519,
       "status_label": "BASSO"
     },
     "ai_risk": {
@@ -1608,10 +1608,6 @@
     "climate_biosphere": {
       "co2_chart": [
         {
-          "date": "2025-07-02",
-          "value": 428.57
-        },
-        {
           "date": "2025-07-03",
           "value": 428.72
         },
@@ -3066,13 +3062,13 @@
         {
           "date": "2026-11-27",
           "value": 430.81
+        },
+        {
+          "date": "2026-11-28",
+          "value": 430.8
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-11-28",
-          "value": 9.522
-        },
         {
           "date": "2025-11-29",
           "value": 9.58
@@ -4528,6 +4524,10 @@
         {
           "date": "2026-11-27",
           "value": 9.549
+        },
+        {
+          "date": "2026-11-28",
+          "value": 9.536
         }
       ]
     },
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-11-21T00:00",
-          "value": 2.67
-        },
-        {
-          "date": "2026-11-21T03:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-21T06:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-21T09:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-21T12:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-21T15:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-11-21T18:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-21T21:00",
-          "value": 1.33
-        },
-        {
           "date": "2026-11-22T00:00",
           "value": 0.67
         },
@@ -6240,6 +6208,38 @@
         {
           "date": "2026-11-28T12:00",
           "value": 3.67
+        },
+        {
+          "date": "2026-11-28T15:00",
+          "value": 3.67
+        },
+        {
+          "date": "2026-11-28T18:00",
+          "value": 4.67
+        },
+        {
+          "date": "2026-11-28T21:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-11-29T00:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-11-29T03:00",
+          "value": 3.67
+        },
+        {
+          "date": "2026-11-29T06:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-11-29T09:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-11-29T12:00",
+          "value": 3.0
         }
       ]
     }
@@ -6265,10 +6265,10 @@
     "climate_biosphere": [
       {
         "title": "Concentrazione CO2 a quota 430.8 ppm a Mauna Loa",
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 430.81 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 430.80 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6279,11 +6279,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 9.55 milioni di kmq",
-        "date": "2026-11-27",
+        "title": "Estensione ghiaccio marino artico: 9.54 milioni di kmq",
+        "date": "2026-11-28",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.55 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.54 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6496,11 +6496,11 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 3.7 (Picco 4.0)",
-        "date": "2026-11-28",
+        "title": "Monitoraggio Clima Spaziale: Kp a 3.0 (Picco 4.7)",
+        "date": "2026-11-29",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
-        "summary": "CLIMA SPAZIALE QUIETO (Kp=4.0): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
+        "summary": "CLIMA SPAZIALE QUIETO (Kp=4.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
         "category": "Rischi Naturali e Cosmici",
         "severity": 1,
         "tags": [
@@ -6511,8 +6511,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 13 eventi nell'ultimo mese",
-        "date": "2026-11-28",
+        "title": "Attivita Sismica Significativa: 16 eventi nell'ultimo mese",
+        "date": "2026-11-29",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 6.8 - 105 km NE of Lospalos, Timor Leste.",
@@ -6552,5 +6552,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~176.039 giorni (~482 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.299%. 5y: 2.04%. 10y: 5.83%. 50y: 15.10%. 100y: 18.62%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~176.037 giorni (~482 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.299%. 5y: 2.04%. 10y: 5.83%. 50y: 15.10%. 100y: 18.63%."
 }
