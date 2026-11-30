@@ -3,56 +3,56 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-11-29T15:25:04.725471+00:00",
+    "generated_at": "2026-11-30T18:57:14.979784+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
-    "effective_expected_years": 482.0,
-    "effective_expected_days": 176037,
+    "effective_expected_years": 482.8,
+    "effective_expected_days": 176345,
     "future_potential_lost_pct": 99.76,
-    "daily_delta_days_vs_norm": -31425
+    "daily_delta_days_vs_norm": -31117
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.002988452858924795,
-      "percentage_str": "0.299%",
-      "odds_str": "1 su 335",
-      "delta_vs_baseline": 0.0004582553062697503,
+      "probability": 0.002966613013317465,
+      "percentage_str": "0.297%",
+      "odds_str": "1 su 337",
+      "delta_vs_baseline": 0.00043641546066242043,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.020389565316088376,
-      "percentage_str": "2.04%",
+      "probability": 0.02033641303332223,
+      "percentage_str": "2.03%",
       "odds_str": "1 su 49",
-      "delta_vs_baseline": 0.0030043213608311747,
+      "delta_vs_baseline": 0.00295116907806503,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.05825885037487177,
-      "percentage_str": "5.83%",
+      "probability": 0.05819200438542549,
+      "percentage_str": "5.82%",
       "odds_str": "1 su 17",
-      "delta_vs_baseline": 0.008570826381738117,
+      "delta_vs_baseline": 0.008503980392291832,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.15101710797497825,
-      "percentage_str": "15.10%",
+      "probability": 0.15082058205135163,
+      "percentage_str": "15.08%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": 0.021231586219109033,
+      "delta_vs_baseline": 0.02103506029548241,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.18625094420086807,
-      "percentage_str": "18.63%",
+      "probability": 0.18596089965074003,
+      "percentage_str": "18.60%",
       "odds_str": "1 su 5",
-      "delta_vs_baseline": 0.025543732584263457,
+      "delta_vs_baseline": 0.025253688034135413,
       "risk_tier": "ELEVATO"
     }
   },
@@ -65,13 +65,13 @@
       "category_id": "nuclear_war",
       "category_name": "Guerra Nucleare & Conflitti",
       "baseline_100y": 0.001,
-      "modulator": 1.086,
-      "prob_1y": 4e-05,
-      "prob_5y": 0.00013,
-      "prob_10y": 0.00024,
-      "prob_50y": 0.0008,
-      "prob_100y": 0.0012,
-      "percentile_driver": 0.608,
+      "modulator": 0.763,
+      "prob_1y": 1.8e-05,
+      "prob_5y": 7e-05,
+      "prob_10y": 0.00017,
+      "prob_50y": 0.0005,
+      "prob_100y": 0.0008,
+      "percentile_driver": 0.204,
       "status_label": "NORMALE"
     },
     "pandemics": {
@@ -91,13 +91,13 @@
       "category_id": "climate",
       "category_name": "Collasso Climatico ed Ecosistemico",
       "baseline_100y": 0.001,
-      "modulator": 1.134,
+      "modulator": 1.132,
       "prob_1y": 2e-06,
       "prob_5y": 3e-05,
       "prob_10y": 0.0001,
       "prob_50y": 0.0007,
       "prob_100y": 0.0012,
-      "percentile_driver": 0.835,
+      "percentile_driver": 0.83,
       "status_label": "PRESSIONE COSTANTE"
     },
     "cosmic": {
@@ -1608,10 +1608,6 @@
     "climate_biosphere": {
       "co2_chart": [
         {
-          "date": "2025-07-03",
-          "value": 428.72
-        },
-        {
           "date": "2025-07-04",
           "value": 428.23
         },
@@ -3066,13 +3062,13 @@
         {
           "date": "2026-11-28",
           "value": 430.8
+        },
+        {
+          "date": "2026-11-29",
+          "value": 431.02
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-11-29",
-          "value": 9.58
-        },
         {
           "date": "2025-11-30",
           "value": 9.626
@@ -4528,39 +4524,15 @@
         {
           "date": "2026-11-28",
           "value": 9.536
+        },
+        {
+          "date": "2026-11-29",
+          "value": 9.678
         }
       ]
     },
     "geopolitics_nuclear": {
       "gpr_daily_chart": [
-        {
-          "date": "2025-11-24",
-          "value": 173.25144958496094
-        },
-        {
-          "date": "2025-11-25",
-          "value": 188.14927673339844
-        },
-        {
-          "date": "2025-11-26",
-          "value": 118.30599212646484
-        },
-        {
-          "date": "2025-11-27",
-          "value": 181.4025115966797
-        },
-        {
-          "date": "2025-11-28",
-          "value": 151.36514282226562
-        },
-        {
-          "date": "2025-11-29",
-          "value": 75.81580352783203
-        },
-        {
-          "date": "2025-11-30",
-          "value": 77.03646087646484
-        },
         {
           "date": "2025-12-01",
           "value": 149.9516143798828
@@ -5871,35 +5843,35 @@
         },
         {
           "date": "2026-10-24",
-          "value": 157.74131774902344
+          "value": 110.41893005371094
         },
         {
           "date": "2026-10-25",
-          "value": 81.59033203125
+          "value": 73.43130493164062
         },
         {
           "date": "2026-10-26",
-          "value": 165.62838745117188
+          "value": 167.3013916015625
         },
         {
           "date": "2026-10-27",
-          "value": 141.7540283203125
+          "value": 142.84173583984375
         },
         {
           "date": "2026-10-28",
-          "value": 101.82073211669922
+          "value": 93.75191497802734
         },
         {
           "date": "2026-10-29",
-          "value": 260.7765808105469
+          "value": 217.93209838867188
         },
         {
           "date": "2026-10-30",
-          "value": 135.60218811035156
+          "value": 133.66500854492188
         },
         {
           "date": "2026-10-31",
-          "value": 154.5417022705078
+          "value": 158.74925231933594
         },
         {
           "date": "2026-11-01",
@@ -5967,11 +5939,11 @@
         },
         {
           "date": "2026-11-17",
-          "value": 159.4671630859375
+          "value": 159.1189727783203
         },
         {
           "date": "2026-11-18",
-          "value": 198.8912353515625
+          "value": 198.4803009033203
         },
         {
           "date": "2026-11-19",
@@ -5979,56 +5951,52 @@
         },
         {
           "date": "2026-11-20",
-          "value": 174.34567260742188
+          "value": 175.11370849609375
         },
         {
           "date": "2026-11-21",
-          "value": 140.0662841796875
+          "value": 140.9603271484375
         },
         {
           "date": "2026-11-22",
-          "value": 110.98809051513672
+          "value": 120.14494323730469
         },
         {
           "date": "2026-11-23",
-          "value": 150.14471435546875
+          "value": 137.0161895751953
+        },
+        {
+          "date": "2026-11-24",
+          "value": 92.87572479248047
+        },
+        {
+          "date": "2026-11-25",
+          "value": 106.3993911743164
+        },
+        {
+          "date": "2026-11-26",
+          "value": 167.10281372070312
+        },
+        {
+          "date": "2026-11-27",
+          "value": 182.64784240722656
+        },
+        {
+          "date": "2026-11-28",
+          "value": 110.41893005371094
+        },
+        {
+          "date": "2026-11-29",
+          "value": 69.63356018066406
+        },
+        {
+          "date": "2026-11-30",
+          "value": 93.0496597290039
         }
       ]
     },
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-11-22T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-22T03:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-22T06:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-11-22T09:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-22T12:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-22T15:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-22T18:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-22T21:00",
-          "value": 1.67
-        },
         {
           "date": "2026-11-23T00:00",
           "value": 0.67
@@ -6240,6 +6208,42 @@
         {
           "date": "2026-11-29T12:00",
           "value": 3.0
+        },
+        {
+          "date": "2026-11-29T15:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-11-29T18:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-11-29T21:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-11-30T00:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-11-30T03:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-11-30T06:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-11-30T09:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-11-30T12:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-11-30T15:00",
+          "value": 1.67
         }
       ]
     }
@@ -6264,11 +6268,11 @@
     ],
     "climate_biosphere": [
       {
-        "title": "Concentrazione CO2 a quota 430.8 ppm a Mauna Loa",
-        "date": "2026-11-28",
+        "title": "Concentrazione CO2 a quota 431.0 ppm a Mauna Loa",
+        "date": "2026-11-29",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 430.80 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 431.02 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6279,11 +6283,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 9.54 milioni di kmq",
-        "date": "2026-11-28",
+        "title": "Estensione ghiaccio marino artico: 9.68 milioni di kmq",
+        "date": "2026-11-29",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.54 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.68 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6296,13 +6300,13 @@
     ],
     "geopolitics_nuclear": [
       {
-        "title": "Indice di Rischio Geopolitico GPR a quota 150.1 (RISCHIO GEOPOLITICO ELEVATO)",
-        "date": "2026-11-23",
+        "title": "Indice di Rischio Geopolitico GPR a quota 93.0 (RISCHIO GEOPOLITICO NELLA NORMA)",
+        "date": "2026-11-30",
         "source": "Federal Reserve Board / Matteo Iacoviello",
         "url": "https://www.matteoiacoviello.com/gpr.htm",
-        "summary": "RISCHIO GEOPOLITICO ELEVATO: attriti diplomatici e conflitti regionali attivi. Ultimi eventi tracciati: 2022-02-25: Russia / Ukraine Tensions",
+        "summary": "RISCHIO GEOPOLITICO NELLA NORMA: livello ordinario di conflittualita internazionale. Ultimi eventi tracciati: 2022-02-25: Russia / Ukraine Tensions",
         "category": "Guerra Nucleare e Geopolitica",
-        "severity": 3,
+        "severity": 1,
         "tags": [
           "Geopolitica",
           "Guerra",
@@ -6496,8 +6500,8 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 3.0 (Picco 4.7)",
-        "date": "2026-11-29",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 4.7)",
+        "date": "2026-11-30",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=4.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6511,13 +6515,13 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 16 eventi nell'ultimo mese",
-        "date": "2026-11-29",
+        "title": "Attivita Sismica Significativa: 20 eventi nell'ultimo mese",
+        "date": "2026-11-30",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
-        "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 6.8 - 105 km NE of Lospalos, Timor Leste.",
+        "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
         "category": "Rischi Naturali e Cosmici",
-        "severity": 2,
+        "severity": 3,
         "tags": [
           "Terremoti",
           "Geologia",
@@ -6552,5 +6556,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~176.037 giorni (~482 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.299%. 5y: 2.04%. 10y: 5.83%. 50y: 15.10%. 100y: 18.63%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~176.345 giorni (~483 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.297%. 5y: 2.03%. 10y: 5.82%. 50y: 15.08%. 100y: 18.60%."
 }
