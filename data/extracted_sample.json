@@ -7,15 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 23.81,
-        "current_date": "2026-11-27",
-        "total_records": 9326,
+        "current_value": 21.96,
+        "current_date": "2026-11-30",
+        "total_records": 9327,
         "min_value": 11.86,
         "max_value": 52.33,
-        "mean_value": 19.15,
-        "percentile_5y": 0.818,
+        "mean_value": 19.13,
+        "percentile_5y": 0.761,
         "sparkline": [
-          18.44,
           17.31,
           16.68,
           19.03,
@@ -44,16 +43,13 @@
           26.36,
           28.29,
           26.8,
-          23.81
+          23.81,
+          21.96
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-02",
-          "value": 16.64
-        },
         {
           "date": "2025-07-03",
           "value": 16.38
@@ -1509,13 +1505,17 @@
         {
           "date": "2026-11-27",
           "value": 23.81
+        },
+        {
+          "date": "2026-11-30",
+          "value": 21.96
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 23.81 (TENSIONE MODERATA)",
-        "date": "2026-11-27",
+        "title": "Indice VIX a quota 21.96 (TENSIONE MODERATA)",
+        "date": "2026-11-30",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "TENSIONE MODERATA: mercati in allerta per rischi macroeconomici e geopolitici latenti.",
@@ -1582,15 +1582,14 @@
         "metric_id": "arctic_sea_ice",
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
-        "current_value": 9.68,
-        "current_date": "2026-11-29",
-        "total_records": 15916,
+        "current_value": 9.8,
+        "current_date": "2026-11-30",
+        "total_records": 15917,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
-        "percentile_5y": 0.663,
+        "percentile_5y": 0.654,
         "sparkline": [
-          7.84,
           8.02,
           8.13,
           8.15,
@@ -1619,7 +1618,8 @@
           9.46,
           9.55,
           9.54,
-          9.68
+          9.68,
+          9.8
         ]
       }
     },
@@ -3088,10 +3088,6 @@
       ],
       "sea_ice_chart": [
         {
-          "date": "2025-11-30",
-          "value": 9.626
-        },
-        {
           "date": "2025-12-01",
           "value": 9.938
         },
@@ -4546,6 +4542,10 @@
         {
           "date": "2026-11-29",
           "value": 9.678
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9.8
         }
       ]
     },
@@ -4566,11 +4566,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 9.68 milioni di kmq",
-        "date": "2026-11-29",
+        "title": "Estensione ghiaccio marino artico: 9.80 milioni di kmq",
+        "date": "2026-11-30",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.68 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.80 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -4590,15 +4590,14 @@
         "metric_id": "gprd_index",
         "name": "Geopolitical Risk Index (GPR Daily)",
         "unit": "indice",
-        "current_value": 93.05,
-        "current_date": "2026-11-30",
-        "total_records": 15309,
+        "current_value": 119.53,
+        "current_date": "2026-12-01",
+        "total_records": 15310,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.21,
-        "percentile_5y": 0.204,
+        "mean_value": 144.27,
+        "percentile_5y": 0.397,
         "sparkline": [
-          78.25,
           72.49,
           155.52,
           188.05,
@@ -4625,18 +4624,15 @@
           106.4,
           167.1,
           182.65,
-          110.42,
-          69.63,
-          93.05
+          110.68,
+          67.8,
+          101.66,
+          119.53
         ]
       }
     },
     "time_series": {
       "gpr_daily_chart": [
-        {
-          "date": "2025-12-01",
-          "value": 149.9516143798828
-        },
         {
           "date": "2025-12-02",
           "value": 110.011474609375
@@ -5943,7 +5939,7 @@
         },
         {
           "date": "2026-10-24",
-          "value": 110.41893005371094
+          "value": 136.7091522216797
         },
         {
           "date": "2026-10-25",
@@ -5971,11 +5967,11 @@
         },
         {
           "date": "2026-10-31",
-          "value": 158.74925231933594
+          "value": 148.1659698486328
         },
         {
           "date": "2026-11-01",
-          "value": 78.2496337890625
+          "value": 69.55522918701172
         },
         {
           "date": "2026-11-02",
@@ -6083,22 +6079,26 @@
         },
         {
           "date": "2026-11-28",
-          "value": 110.41893005371094
+          "value": 110.68245697021484
         },
         {
           "date": "2026-11-29",
-          "value": 69.63356018066406
+          "value": 67.80109405517578
         },
         {
           "date": "2026-11-30",
-          "value": 93.0496597290039
+          "value": 101.66448211669922
+        },
+        {
+          "date": "2026-12-01",
+          "value": 119.525634765625
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice di Rischio Geopolitico GPR a quota 93.0 (RISCHIO GEOPOLITICO NELLA NORMA)",
-        "date": "2026-11-30",
+        "title": "Indice di Rischio Geopolitico GPR a quota 119.5 (RISCHIO GEOPOLITICO NELLA NORMA)",
+        "date": "2026-12-01",
         "source": "Federal Reserve Board / Matteo Iacoviello",
         "url": "https://www.matteoiacoviello.com/gpr.htm",
         "summary": "RISCHIO GEOPOLITICO NELLA NORMA: livello ordinario di conflittualita internazionale. Ultimi eventi tracciati: 2022-02-25: Russia / Ukraine Tensions",
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 12.0,
-        "current_date": "2026-11-30",
+        "current_date": "2026-12-02",
         "total_records": 12,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6136,6 +6136,21 @@
     },
     "time_series": {},
     "news_items": [
+      {
+        "title": "Long COVID and depression or anxiety tied to brain changes",
+        "date": "Tue, 01 Dec 2026",
+        "source": "CIDRAP (University of Minnesota)",
+        "url": "https://www.cidrap.umn.edu/covid-19/long-covid-and-depression-or-anxiety-tied-brain-changes",
+        "summary": "<p><span>More research is needed to understand the role that having more white matter in the brain plays in the neurologic symptoms of long COVID.</span></p>",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 1,
+        "tags": [
+          "Pandemie",
+          "Infezioni",
+          "Biosicurezza",
+          "CIDRAP"
+        ]
+      },
       {
         "title": "Half of adults in long-COVID study report difficulty breathing 4 years later",
         "date": "Wed, 25 Nov 2026",
@@ -6204,21 +6219,6 @@
         "summary": "<p><span>Over six months of follow-up, those who took the antiviral drug also had a 30% lower rate of hospitalization and a 47% lower rate of all-cause death than those who didn’t receive it.</span></",
         "category": "Pandemie e Rischi Biologici",
         "severity": 1,
-        "tags": [
-          "Pandemie",
-          "Infezioni",
-          "Biosicurezza",
-          "CIDRAP"
-        ]
-      },
-      {
-        "title": "US flu activity continues to climb",
-        "date": "Fri, 20 Nov 2026",
-        "source": "CIDRAP (University of Minnesota)",
-        "url": "https://www.cidrap.umn.edu/influenza-general/us-flu-activity-continues-climb",
-        "summary": "<p><span>More Americans are seeking healthcare for flulike symptoms, but the virus does not yet appear to cause more severe illness.</span></p>",
-        "category": "Pandemie e Rischi Biologici",
-        "severity": 2,
         "tags": [
           "Pandemie",
           "Infezioni",
@@ -6326,24 +6326,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 1.67,
-        "current_date": "2026-11-30",
-        "total_records": 62,
+        "current_value": 1.0,
+        "current_date": "2026-12-02",
+        "total_records": 56,
         "min_value": 0.0,
         "max_value": 4.67,
-        "mean_value": 1.62,
+        "mean_value": 1.67,
         "percentile_5y": 0.519,
         "sparkline": [
-          2.0,
-          1.0,
-          0.33,
-          0.33,
-          0.33,
-          0.33,
-          1.0,
-          2.33,
-          4.0,
-          2.67,
           3.33,
           3.33,
           3.67,
@@ -6363,76 +6353,22 @@
           1.33,
           1.33,
           0.67,
-          1.67
+          1.67,
+          1.33,
+          1.33,
+          0.67,
+          0.33,
+          0.0,
+          0.33,
+          0.0,
+          1.33,
+          1.67,
+          1.0
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-11-23T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-23T03:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-23T06:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-11-23T09:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-23T12:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-23T15:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-11-23T18:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-23T21:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-24T00:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-24T03:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-24T06:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-11-24T09:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-24T12:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-24T15:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-24T18:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-24T21:00",
-          "value": 1.33
-        },
         {
           "date": "2026-11-25T00:00",
           "value": 3.0
@@ -6616,13 +6552,53 @@
         {
           "date": "2026-11-30T15:00",
           "value": 1.67
+        },
+        {
+          "date": "2026-11-30T18:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-11-30T21:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-01T00:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-01T03:00",
+          "value": 0.33
+        },
+        {
+          "date": "2026-12-01T06:00",
+          "value": 0.0
+        },
+        {
+          "date": "2026-12-01T09:00",
+          "value": 0.33
+        },
+        {
+          "date": "2026-12-01T12:00",
+          "value": 0.0
+        },
+        {
+          "date": "2026-12-01T15:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-01T18:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-01T21:00",
+          "value": 1.0
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 4.7)",
-        "date": "2026-11-30",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.0 (Picco 4.7)",
+        "date": "2026-12-02",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=4.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6637,7 +6613,7 @@
       },
       {
         "title": "Attivita Sismica Significativa: 20 eventi nell'ultimo mese",
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
