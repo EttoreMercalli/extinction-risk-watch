@@ -7,16 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 21.96,
-        "current_date": "2026-11-30",
-        "total_records": 9327,
+        "current_value": 18.38,
+        "current_date": "2026-12-02",
+        "total_records": 9329,
         "min_value": 11.86,
         "max_value": 52.33,
-        "mean_value": 19.13,
-        "percentile_5y": 0.761,
+        "mean_value": 19.12,
+        "percentile_5y": 0.547,
         "sparkline": [
-          17.31,
-          16.68,
           19.03,
           19.45,
           18.39,
@@ -44,20 +42,14 @@
           28.29,
           26.8,
           23.81,
-          21.96
+          21.96,
+          19.26,
+          18.38
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-03",
-          "value": 16.38
-        },
-        {
-          "date": "2025-07-04",
-          "value": 17.48
-        },
         {
           "date": "2025-07-07",
           "value": 17.79
@@ -1509,18 +1501,26 @@
         {
           "date": "2026-11-30",
           "value": 21.96
+        },
+        {
+          "date": "2026-12-01",
+          "value": 19.26
+        },
+        {
+          "date": "2026-12-02",
+          "value": 18.38
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 21.96 (TENSIONE MODERATA)",
-        "date": "2026-11-30",
+        "title": "Indice VIX a quota 18.38 (STABILITÀ FINANZIARIA)",
+        "date": "2026-12-02",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
-        "summary": "TENSIONE MODERATA: mercati in allerta per rischi macroeconomici e geopolitici latenti.",
+        "summary": "STABILITÀ FINANZIARIA: volatilità contenuta, assenza di shock sistemici immediati sulla liquidità globale.",
         "category": "Fragilità Finanziaria e Sistemica",
-        "severity": 3,
+        "severity": 1,
         "tags": [
           "VIX",
           "Mercati",
@@ -1538,15 +1538,14 @@
         "metric_id": "co2_mauna_loa",
         "name": "Concentrazione Atmosferica CO2 (Mauna Loa)",
         "unit": "ppm",
-        "current_value": 431.02,
-        "current_date": "2026-11-29",
-        "total_records": 16043,
+        "current_value": 430.98,
+        "current_date": "2026-12-01",
+        "total_records": 16044,
         "min_value": 326.06,
         "max_value": 433.95,
         "mean_value": 375.24,
         "percentile_5y": 0.997,
         "sparkline": [
-          427.18,
           427.01,
           427.25,
           427.22,
@@ -1575,22 +1574,22 @@
           430.37,
           430.81,
           430.8,
-          431.02
+          431.02,
+          430.98
         ]
       },
       "sea_ice": {
         "metric_id": "arctic_sea_ice",
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
-        "current_value": 9.8,
-        "current_date": "2026-11-30",
-        "total_records": 15917,
+        "current_value": 10.04,
+        "current_date": "2026-12-01",
+        "total_records": 15918,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
-        "percentile_5y": 0.654,
+        "percentile_5y": 0.638,
         "sparkline": [
-          8.02,
           8.13,
           8.15,
           8.24,
@@ -1619,16 +1618,13 @@
           9.55,
           9.54,
           9.68,
-          9.8
+          9.8,
+          10.04
         ]
       }
     },
     "time_series": {
       "co2_chart": [
-        {
-          "date": "2025-07-04",
-          "value": 428.23
-        },
         {
           "date": "2025-07-05",
           "value": 428.37
@@ -3084,13 +3080,13 @@
         {
           "date": "2026-11-29",
           "value": 431.02
+        },
+        {
+          "date": "2026-12-01",
+          "value": 430.98
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-01",
-          "value": 9.938
-        },
         {
           "date": "2025-12-02",
           "value": 10.001
@@ -4546,16 +4542,20 @@
         {
           "date": "2026-11-30",
           "value": 9.8
+        },
+        {
+          "date": "2026-12-01",
+          "value": 10.042
         }
       ]
     },
     "news_items": [
       {
         "title": "Concentrazione CO2 a quota 431.0 ppm a Mauna Loa",
-        "date": "2026-11-29",
+        "date": "2026-12-01",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.02 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 430.98 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -4566,11 +4566,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 9.80 milioni di kmq",
-        "date": "2026-11-30",
+        "title": "Estensione ghiaccio marino artico: 10.04 milioni di kmq",
+        "date": "2026-12-01",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 9.80 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.04 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -4595,7 +4595,7 @@
         "total_records": 15310,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.27,
+        "mean_value": 144.29,
         "percentile_5y": 0.397,
         "sparkline": [
           72.49,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 12.0,
-        "current_date": "2026-12-02",
+        "current_date": "2026-12-03",
         "total_records": 12,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6136,6 +6136,51 @@
     },
     "time_series": {},
     "news_items": [
+      {
+        "title": "Vaccine Integrity Project, AMA begin review of 2027-28 annual respiratory vaccines",
+        "date": "Wed, 02 Dec 2026",
+        "source": "CIDRAP (University of Minnesota)",
+        "url": "https://www.cidrap.umn.edu/vaccine-integrity-project/vaccine-integrity-project-ama-begin-review-2027-28-annual-respiratory",
+        "summary": "<p><span>This is a new era in the collaboration between the 2 organizations.</span></p>",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 1,
+        "tags": [
+          "Pandemie",
+          "Infezioni",
+          "Biosicurezza",
+          "CIDRAP"
+        ]
+      },
+      {
+        "title": "Few people infected with both flu and COVID-19 receive antiviral drugs",
+        "date": "Wed, 02 Dec 2026",
+        "source": "CIDRAP (University of Minnesota)",
+        "url": "https://www.cidrap.umn.edu/covid-19/few-people-infected-both-flu-and-covid-19-receive-antiviral-drugs",
+        "summary": "<p><span>A new study finds that clinicians rarely prescribe antiviral medications to people infected with both COVID-19 and influenza, even though the drugs are safe.</span></p>",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 2,
+        "tags": [
+          "Pandemie",
+          "Infezioni",
+          "Biosicurezza",
+          "CIDRAP"
+        ]
+      },
+      {
+        "title": "New studies find higher COVID hospital rates in pregnant women, lingering symptoms after childbirth",
+        "date": "Wed, 02 Dec 2026",
+        "source": "CIDRAP (University of Minnesota)",
+        "url": "https://www.cidrap.umn.edu/covid-19/new-studies-find-higher-covid-hospital-rates-pregnant-women-lingering-symptoms-after",
+        "summary": "<p><span>The researchers call pregnancy a period of “increased vulnerability to severe COVID-19.”</span></p>",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 1,
+        "tags": [
+          "Pandemie",
+          "Infezioni",
+          "Biosicurezza",
+          "CIDRAP"
+        ]
+      },
       {
         "title": "Long COVID and depression or anxiety tied to brain changes",
         "date": "Tue, 01 Dec 2026",
@@ -6174,51 +6219,6 @@
         "summary": "<p><span>But only 6% of eligible patients got the flu shot during their hospital stay, despite guidelines recommending it for people having acute coronary symptoms.</span></p>",
         "category": "Pandemie e Rischi Biologici",
         "severity": 2,
-        "tags": [
-          "Pandemie",
-          "Infezioni",
-          "Biosicurezza",
-          "CIDRAP"
-        ]
-      },
-      {
-        "title": "Biotech firm predicts its antibody injections could compete with COVID vaccines",
-        "date": "Tue, 24 Nov 2026",
-        "source": "CIDRAP (University of Minnesota)",
-        "url": "https://www.cidrap.umn.edu/covid-19/biotech-firm-predicts-its-antibody-injections-could-compete-covid-vaccines",
-        "summary": "<p><span>Invivyd boasts that people given its monoclonal antibody injection produce antibody levels that could reduce COVID symptoms 70% to 90%.</span></p>",
-        "category": "Pandemie e Rischi Biologici",
-        "severity": 1,
-        "tags": [
-          "Pandemie",
-          "Infezioni",
-          "Biosicurezza",
-          "CIDRAP"
-        ]
-      },
-      {
-        "title": "College students drove COVID spread during pandemic, data suggest",
-        "date": "Mon, 23 Nov 2026",
-        "source": "CIDRAP (University of Minnesota)",
-        "url": "https://www.cidrap.umn.edu/covid-19/college-students-drove-covid-spread-during-pandemic-data-suggest",
-        "summary": "<p><span>Most SARS-CoV-2 Omicron variants reached 50% frequency earlier in colleges than in other settings, with lead times of 4 to 13 days.</span></p>",
-        "category": "Pandemie e Rischi Biologici",
-        "severity": 1,
-        "tags": [
-          "Pandemie",
-          "Infezioni",
-          "Biosicurezza",
-          "CIDRAP"
-        ]
-      },
-      {
-        "title": "Paxlovid tied to 12% lower risk of long COVID in high-risk adults",
-        "date": "Mon, 23 Nov 2026",
-        "source": "CIDRAP (University of Minnesota)",
-        "url": "https://www.cidrap.umn.edu/covid-19/paxlovid-tied-12-lower-risk-long-covid-high-risk-adults",
-        "summary": "<p><span>Over six months of follow-up, those who took the antiviral drug also had a 30% lower rate of hospitalization and a 47% lower rate of all-cause death than those who didn’t receive it.</span></",
-        "category": "Pandemie e Rischi Biologici",
-        "severity": 1,
         "tags": [
           "Pandemie",
           "Infezioni",
@@ -6326,24 +6326,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 1.0,
-        "current_date": "2026-12-02",
-        "total_records": 56,
+        "current_value": 1.33,
+        "current_date": "2026-12-03",
+        "total_records": 58,
         "min_value": 0.0,
         "max_value": 4.67,
-        "mean_value": 1.67,
+        "mean_value": 1.61,
         "percentile_5y": 0.519,
         "sparkline": [
-          3.33,
-          3.33,
-          3.67,
-          3.67,
-          4.67,
-          3.33,
-          3.0,
-          3.67,
-          2.33,
-          2.0,
           3.0,
           2.67,
           1.33,
@@ -6363,44 +6353,22 @@
           0.0,
           1.33,
           1.67,
-          1.0
+          1.0,
+          0.67,
+          2.0,
+          1.33,
+          1.0,
+          2.0,
+          1.33,
+          0.67,
+          1.67,
+          1.0,
+          1.33
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-11-25T00:00",
-          "value": 3.0
-        },
-        {
-          "date": "2026-11-25T03:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-11-25T06:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-11-25T09:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-25T12:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-25T15:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-25T18:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-25T21:00",
-          "value": 0.67
-        },
         {
           "date": "2026-11-26T00:00",
           "value": 0.33
@@ -6592,13 +6560,53 @@
         {
           "date": "2026-12-01T21:00",
           "value": 1.0
+        },
+        {
+          "date": "2026-12-02T00:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-02T03:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-02T06:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-02T09:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-02T12:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-02T15:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-02T18:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-02T21:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-03T00:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-03T03:00",
+          "value": 1.33
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.0 (Picco 4.7)",
-        "date": "2026-12-02",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.3 (Picco 4.7)",
+        "date": "2026-12-03",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=4.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6612,8 +6620,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 20 eventi nell'ultimo mese",
-        "date": "2026-12-02",
+        "title": "Attivita Sismica Significativa: 22 eventi nell'ultimo mese",
+        "date": "2026-12-03",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
