@@ -7,15 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 18.46,
-        "current_date": "2026-12-03",
-        "total_records": 9330,
+        "current_value": 21.67,
+        "current_date": "2026-12-04",
+        "total_records": 9331,
         "min_value": 11.86,
         "max_value": 52.33,
         "mean_value": 19.12,
-        "percentile_5y": 0.555,
+        "percentile_5y": 0.749,
         "sparkline": [
-          19.45,
           18.39,
           17.52,
           16.91,
@@ -44,16 +43,13 @@
           21.96,
           19.26,
           18.38,
-          18.46
+          18.46,
+          21.67
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-08",
-          "value": 16.81
-        },
         {
           "date": "2025-07-09",
           "value": 15.94
@@ -1509,18 +1505,22 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.67
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 18.46 (STABILITÀ FINANZIARIA)",
-        "date": "2026-12-03",
+        "title": "Indice VIX a quota 21.67 (TENSIONE MODERATA)",
+        "date": "2026-12-04",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
-        "summary": "STABILITÀ FINANZIARIA: volatilità contenuta, assenza di shock sistemici immediati sulla liquidità globale.",
+        "summary": "TENSIONE MODERATA: mercati in allerta per rischi macroeconomici e geopolitici latenti.",
         "category": "Fragilità Finanziaria e Sistemica",
-        "severity": 1,
+        "severity": 3,
         "tags": [
           "VIX",
           "Mercati",
@@ -1538,15 +1538,14 @@
         "metric_id": "co2_mauna_loa",
         "name": "Concentrazione Atmosferica CO2 (Mauna Loa)",
         "unit": "ppm",
-        "current_value": 430.63,
-        "current_date": "2026-12-03",
-        "total_records": 16046,
+        "current_value": 429.56,
+        "current_date": "2026-12-04",
+        "total_records": 16047,
         "min_value": 326.06,
         "max_value": 433.95,
         "mean_value": 375.25,
-        "percentile_5y": 0.995,
+        "percentile_5y": 0.991,
         "sparkline": [
-          427.22,
           427.9,
           428.25,
           428.26,
@@ -1575,7 +1574,8 @@
           431.02,
           430.98,
           430.81,
-          430.63
+          430.63,
+          429.56
         ]
       },
       "sea_ice": {
@@ -1625,10 +1625,6 @@
     },
     "time_series": {
       "co2_chart": [
-        {
-          "date": "2025-07-07",
-          "value": 428.45
-        },
         {
           "date": "2025-07-08",
           "value": 428.49
@@ -3084,6 +3080,10 @@
         {
           "date": "2026-12-03",
           "value": 430.63
+        },
+        {
+          "date": "2026-12-04",
+          "value": 429.56
         }
       ],
       "sea_ice_chart": [
@@ -4551,11 +4551,11 @@
     },
     "news_items": [
       {
-        "title": "Concentrazione CO2 a quota 430.6 ppm a Mauna Loa",
-        "date": "2026-12-03",
+        "title": "Concentrazione CO2 a quota 429.6 ppm a Mauna Loa",
+        "date": "2026-12-04",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 430.63 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 429.56 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -4595,7 +4595,7 @@
         "total_records": 15310,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.66,
+        "mean_value": 144.7,
         "percentile_5y": 0.518,
         "sparkline": [
           72.49,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 12.0,
-        "current_date": "2026-12-04",
+        "current_date": "2026-12-05",
         "total_records": 12,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6326,23 +6326,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 2.33,
-        "current_date": "2026-12-04",
-        "total_records": 60,
+        "current_value": 1.67,
+        "current_date": "2026-12-05",
+        "total_records": 61,
         "min_value": 0.0,
         "max_value": 4.67,
-        "mean_value": 1.74,
+        "mean_value": 1.91,
         "percentile_5y": 0.519,
         "sparkline": [
-          1.33,
-          1.33,
-          0.67,
-          0.33,
-          0.0,
-          0.33,
-          0.0,
-          1.33,
-          1.67,
           1.0,
           0.67,
           2.0,
@@ -6363,44 +6354,21 @@
           2.33,
           3.33,
           3.33,
-          2.33
+          2.33,
+          2.0,
+          1.67,
+          3.33,
+          2.33,
+          3.0,
+          2.33,
+          2.0,
+          1.33,
+          1.67
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-11-27T00:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-27T03:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-27T06:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-27T09:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-27T12:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-27T15:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-11-27T18:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-27T21:00",
-          "value": 2.33
-        },
         {
           "date": "2026-11-28T00:00",
           "value": 4.0
@@ -6608,13 +6576,49 @@
         {
           "date": "2026-12-04T09:00",
           "value": 2.33
+        },
+        {
+          "date": "2026-12-04T12:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-04T15:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-04T18:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-04T21:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-05T00:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-05T03:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-05T06:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-05T09:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-05T12:00",
+          "value": 1.67
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 2.3 (Picco 4.7)",
-        "date": "2026-12-04",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 4.7)",
+        "date": "2026-12-05",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=4.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6628,8 +6632,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 23 eventi nell'ultimo mese",
-        "date": "2026-12-04",
+        "title": "Attivita Sismica Significativa: 24 eventi nell'ultimo mese",
+        "date": "2026-12-05",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
