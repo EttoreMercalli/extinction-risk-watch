@@ -3,56 +3,56 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-12-05T15:28:42.617665+00:00",
+    "generated_at": "2026-12-06T15:30:50.810883+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
     "effective_expected_years": 492.0,
-    "effective_expected_days": 179706,
+    "effective_expected_days": 179707,
     "future_potential_lost_pct": 99.75,
-    "daily_delta_days_vs_norm": -27756
+    "daily_delta_days_vs_norm": -27755
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.002926525651986145,
+      "probability": 0.0029264963070130268,
       "percentage_str": "0.293%",
       "odds_str": "1 su 342",
-      "delta_vs_baseline": 0.00039632809933110025,
+      "delta_vs_baseline": 0.0003962987543579821,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.019993182028925194,
+      "probability": 0.019993066253009006,
       "percentage_str": "2.00%",
       "odds_str": "1 su 50",
-      "delta_vs_baseline": 0.0026079380736679925,
+      "delta_vs_baseline": 0.002607822297751805,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.05715792250676832,
+      "probability": 0.057157754462577204,
       "percentage_str": "5.72%",
       "odds_str": "1 su 17",
-      "delta_vs_baseline": 0.007469898513634665,
+      "delta_vs_baseline": 0.007469730469443547,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.1482371409341673,
+      "probability": 0.14823671201735078,
       "percentage_str": "14.82%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": 0.018451619178298073,
+      "delta_vs_baseline": 0.018451190261481565,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.18286051544872917,
+      "probability": 0.18285937674192354,
       "percentage_str": "18.29%",
       "odds_str": "1 su 5",
-      "delta_vs_baseline": 0.02215330383212455,
+      "delta_vs_baseline": 0.022152165125318923,
       "risk_tier": "ELEVATO"
     }
   },
@@ -91,26 +91,26 @@
       "category_id": "climate",
       "category_name": "Collasso Climatico ed Ecosistemico",
       "baseline_100y": 0.001,
-      "modulator": 1.124,
+      "modulator": 1.126,
       "prob_1y": 2e-06,
       "prob_5y": 3e-05,
       "prob_10y": 0.0001,
       "prob_50y": 0.0007,
       "prob_100y": 0.0012,
-      "percentile_driver": 0.811,
+      "percentile_driver": 0.816,
       "status_label": "PRESSIONE COSTANTE"
     },
     "cosmic": {
       "category_id": "cosmic",
       "category_name": "Rischi Naturali e Cosmici",
       "baseline_100y": 0.0001,
-      "modulator": 1.006,
+      "modulator": 0.972,
       "prob_1y": 1e-06,
-      "prob_5y": 1e-05,
+      "prob_5y": 0.0,
       "prob_10y": 1e-05,
-      "prob_50y": 0.0001,
+      "prob_50y": 0.0,
       "prob_100y": 0.0001,
-      "percentile_driver": 0.519,
+      "percentile_driver": 0.408,
       "status_label": "BASSO"
     },
     "ai_risk": {
@@ -1608,10 +1608,6 @@
     "climate_biosphere": {
       "co2_chart": [
         {
-          "date": "2025-07-08",
-          "value": 428.49
-        },
-        {
           "date": "2025-07-09",
           "value": 428.43
         },
@@ -3066,17 +3062,13 @@
         {
           "date": "2026-12-04",
           "value": 429.56
+        },
+        {
+          "date": "2026-12-05",
+          "value": 431.89
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-04",
-          "value": 10.361
-        },
-        {
-          "date": "2025-12-05",
-          "value": 10.476
-        },
         {
           "date": "2025-12-06",
           "value": 10.423
@@ -4528,6 +4520,14 @@
         {
           "date": "2026-12-03",
           "value": 10.136
+        },
+        {
+          "date": "2026-12-04",
+          "value": 10.142
+        },
+        {
+          "date": "2026-12-05",
+          "value": 10.105
         }
       ]
     },
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-11-28T00:00",
-          "value": 4.0
-        },
-        {
-          "date": "2026-11-28T03:00",
-          "value": 2.67
-        },
-        {
-          "date": "2026-11-28T06:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-11-28T09:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-11-28T12:00",
-          "value": 3.67
-        },
-        {
-          "date": "2026-11-28T15:00",
-          "value": 3.67
-        },
-        {
-          "date": "2026-11-28T18:00",
-          "value": 4.67
-        },
-        {
-          "date": "2026-11-28T21:00",
-          "value": 3.33
-        },
-        {
           "date": "2026-11-29T00:00",
           "value": 3.0
         },
@@ -6240,6 +6208,38 @@
         {
           "date": "2026-12-05T12:00",
           "value": 1.67
+        },
+        {
+          "date": "2026-12-05T15:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-05T18:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-05T21:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-06T00:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-06T03:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-06T06:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-06T09:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-06T12:00",
+          "value": 2.0
         }
       ]
     }
@@ -6264,11 +6264,11 @@
     ],
     "climate_biosphere": [
       {
-        "title": "Concentrazione CO2 a quota 429.6 ppm a Mauna Loa",
-        "date": "2026-12-04",
+        "title": "Concentrazione CO2 a quota 431.9 ppm a Mauna Loa",
+        "date": "2026-12-05",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 429.56 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 431.89 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6279,11 +6279,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 10.14 milioni di kmq",
-        "date": "2026-12-03",
+        "title": "Estensione ghiaccio marino artico: 10.11 milioni di kmq",
+        "date": "2026-12-05",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.14 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.11 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6496,11 +6496,11 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 4.7)",
-        "date": "2026-12-05",
+        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 3.7)",
+        "date": "2026-12-06",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
-        "summary": "CLIMA SPAZIALE QUIETO (Kp=4.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
+        "summary": "CLIMA SPAZIALE QUIETO (Kp=3.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
         "category": "Rischi Naturali e Cosmici",
         "severity": 1,
         "tags": [
@@ -6512,7 +6512,7 @@
       },
       {
         "title": "Attivita Sismica Significativa: 24 eventi nell'ultimo mese",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
@@ -6552,5 +6552,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~179.706 giorni (~492 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.293%. 5y: 2.00%. 10y: 5.72%. 50y: 14.82%. 100y: 18.29%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~179.707 giorni (~492 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.293%. 5y: 2.00%. 10y: 5.72%. 50y: 14.82%. 100y: 18.29%."
 }
