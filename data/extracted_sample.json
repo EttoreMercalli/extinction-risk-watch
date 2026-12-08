@@ -7,15 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 21.67,
-        "current_date": "2026-12-04",
-        "total_records": 9331,
+        "current_value": 23.26,
+        "current_date": "2026-12-07",
+        "total_records": 9332,
         "min_value": 11.86,
         "max_value": 52.33,
         "mean_value": 19.12,
-        "percentile_5y": 0.75,
+        "percentile_5y": 0.806,
         "sparkline": [
-          18.39,
           17.52,
           16.91,
           17.2,
@@ -39,21 +38,18 @@
           26.36,
           28.29,
           26.8,
-          23.81,
-          21.96,
-          19.26,
-          18.38,
+          23.76,
+          21.85,
+          19.08,
+          18.21,
           18.46,
-          21.67
+          21.67,
+          23.26
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-09",
-          "value": 15.94
-        },
         {
           "date": "2025-07-10",
           "value": 15.78
@@ -1488,19 +1484,19 @@
         },
         {
           "date": "2026-11-27",
-          "value": 23.81
+          "value": 23.76
         },
         {
           "date": "2026-11-30",
-          "value": 21.96
+          "value": 21.85
         },
         {
           "date": "2026-12-01",
-          "value": 19.26
+          "value": 19.08
         },
         {
           "date": "2026-12-02",
-          "value": 18.38
+          "value": 18.21
         },
         {
           "date": "2026-12-03",
@@ -1509,13 +1505,17 @@
         {
           "date": "2026-12-04",
           "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23.26
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 21.67 (TENSIONE MODERATA)",
-        "date": "2026-12-04",
+        "title": "Indice VIX a quota 23.26 (TENSIONE MODERATA)",
+        "date": "2026-12-07",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "TENSIONE MODERATA: mercati in allerta per rischi macroeconomici e geopolitici latenti.",
@@ -1538,15 +1538,14 @@
         "metric_id": "co2_mauna_loa",
         "name": "Concentrazione Atmosferica CO2 (Mauna Loa)",
         "unit": "ppm",
-        "current_value": 429.2,
-        "current_date": "2026-12-06",
-        "total_records": 16049,
+        "current_value": 429.39,
+        "current_date": "2026-12-07",
+        "total_records": 16050,
         "min_value": 326.06,
         "max_value": 433.95,
         "mean_value": 375.26,
-        "percentile_5y": 0.988,
+        "percentile_5y": 0.99,
         "sparkline": [
-          428.26,
           428.84,
           428.95,
           428.57,
@@ -1575,22 +1574,22 @@
           430.63,
           429.56,
           431.89,
-          429.2
+          429.2,
+          429.39
         ]
       },
       "sea_ice": {
         "metric_id": "arctic_sea_ice",
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
-        "current_value": 10.2,
-        "current_date": "2026-12-06",
-        "total_records": 15923,
+        "current_value": 10.28,
+        "current_date": "2026-12-07",
+        "total_records": 15924,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
-        "percentile_5y": 0.627,
+        "percentile_5y": 0.62,
         "sparkline": [
-          8.55,
           8.58,
           8.66,
           8.71,
@@ -1619,16 +1618,13 @@
           10.14,
           10.14,
           10.11,
-          10.2
+          10.2,
+          10.28
         ]
       }
     },
     "time_series": {
       "co2_chart": [
-        {
-          "date": "2025-07-10",
-          "value": 428.43
-        },
         {
           "date": "2025-07-11",
           "value": 428.55
@@ -3084,13 +3080,13 @@
         {
           "date": "2026-12-06",
           "value": 429.2
+        },
+        {
+          "date": "2026-12-07",
+          "value": 429.39
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-07",
-          "value": 10.481
-        },
         {
           "date": "2025-12-08",
           "value": 10.551
@@ -4546,16 +4542,20 @@
         {
           "date": "2026-12-06",
           "value": 10.197
+        },
+        {
+          "date": "2026-12-07",
+          "value": 10.283
         }
       ]
     },
     "news_items": [
       {
-        "title": "Concentrazione CO2 a quota 429.2 ppm a Mauna Loa",
-        "date": "2026-12-06",
+        "title": "Concentrazione CO2 a quota 429.4 ppm a Mauna Loa",
+        "date": "2026-12-07",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 429.20 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 429.39 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -4566,11 +4566,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 10.20 milioni di kmq",
-        "date": "2026-12-06",
+        "title": "Estensione ghiaccio marino artico: 10.28 milioni di kmq",
+        "date": "2026-12-07",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.20 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.28 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 12.0,
-        "current_date": "2026-12-07",
+        "current_date": "2026-12-08",
         "total_records": 12,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6136,6 +6136,36 @@
     },
     "time_series": {},
     "news_items": [
+      {
+        "title": "Flu season is ramping up, just in time for the holidays",
+        "date": "Mon, 07 Dec 2026",
+        "source": "CIDRAP (University of Minnesota)",
+        "url": "https://www.cidrap.umn.edu/influenza-general/flu-season-ramping-just-time-holidays",
+        "summary": "<p><span>The CDC says 30 states are reporting high or very high levels of flu-like illness.</span></p>",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 2,
+        "tags": [
+          "Pandemie",
+          "Infezioni",
+          "Biosicurezza",
+          "CIDRAP"
+        ]
+      },
+      {
+        "title": "Adults with long COVID have $1,800 in added healthcare costs over 4 years, new data suggest",
+        "date": "Mon, 07 Dec 2026",
+        "source": "CIDRAP (University of Minnesota)",
+        "url": "https://www.cidrap.umn.edu/covid-19/adults-long-covid-have-1800-added-healthcare-costs-over-4-years-new-data-suggest",
+        "summary": "<p><span>The cost difference was largest in the first year after infection and decreased over time.</span></p>",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 1,
+        "tags": [
+          "Pandemie",
+          "Infezioni",
+          "Biosicurezza",
+          "CIDRAP"
+        ]
+      },
       {
         "title": "Global health officials eye spread of new COVID variant",
         "date": "Thu, 03 Dec 2026",
@@ -6187,36 +6217,6 @@
         "source": "CIDRAP (University of Minnesota)",
         "url": "https://www.cidrap.umn.edu/covid-19/new-studies-find-higher-covid-hospital-rates-pregnant-women-lingering-symptoms-after",
         "summary": "<p><span>The researchers call pregnancy a period of “increased vulnerability to severe COVID-19.”</span></p>",
-        "category": "Pandemie e Rischi Biologici",
-        "severity": 1,
-        "tags": [
-          "Pandemie",
-          "Infezioni",
-          "Biosicurezza",
-          "CIDRAP"
-        ]
-      },
-      {
-        "title": "Long COVID and depression or anxiety tied to brain changes",
-        "date": "Tue, 01 Dec 2026",
-        "source": "CIDRAP (University of Minnesota)",
-        "url": "https://www.cidrap.umn.edu/covid-19/long-covid-and-depression-or-anxiety-tied-brain-changes",
-        "summary": "<p><span>More research is needed to understand the role that having more white matter in the brain plays in the neurologic symptoms of long COVID.</span></p>",
-        "category": "Pandemie e Rischi Biologici",
-        "severity": 1,
-        "tags": [
-          "Pandemie",
-          "Infezioni",
-          "Biosicurezza",
-          "CIDRAP"
-        ]
-      },
-      {
-        "title": "Half of adults in long-COVID study report difficulty breathing 4 years later",
-        "date": "Wed, 25 Nov 2026",
-        "source": "CIDRAP (University of Minnesota)",
-        "url": "https://www.cidrap.umn.edu/covid-19/half-adults-long-covid-study-report-difficulty-breathing-4-years-later",
-        "summary": "<p><span>Those who report persistent breathing problems tended to be younger and female, and they were less likely to be hospitalized for acute COVID infection.</span></p>",
         "category": "Pandemie e Rischi Biologici",
         "severity": 1,
         "tags": [
@@ -6326,22 +6326,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 1.33,
-        "current_date": "2026-12-07",
+        "current_value": 1.67,
+        "current_date": "2026-12-08",
         "total_records": 62,
         "min_value": 0.0,
         "max_value": 3.33,
-        "mean_value": 1.63,
+        "mean_value": 1.68,
         "percentile_5y": 0.37,
         "sparkline": [
-          2.33,
-          3.33,
-          3.33,
-          2.33,
-          2.0,
-          1.67,
-          3.33,
-          2.33,
           3.0,
           2.33,
           2.0,
@@ -6363,44 +6355,20 @@
           2.33,
           1.67,
           1.0,
-          1.33
+          1.33,
+          2.67,
+          1.67,
+          1.0,
+          2.0,
+          1.33,
+          1.67,
+          1.67,
+          1.67
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-11-30T00:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-11-30T03:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-11-30T06:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-30T09:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-30T12:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-11-30T15:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-11-30T18:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-11-30T21:00",
-          "value": 1.33
-        },
         {
           "date": "2026-12-01T00:00",
           "value": 0.67
@@ -6616,13 +6584,45 @@
         {
           "date": "2026-12-07T15:00",
           "value": 1.33
+        },
+        {
+          "date": "2026-12-07T18:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-07T21:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-08T00:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-08T03:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-08T06:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-08T09:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-08T12:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-08T15:00",
+          "value": 1.67
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.3 (Picco 3.3)",
-        "date": "2026-12-07",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 3.3)",
+        "date": "2026-12-08",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=3.33): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6636,8 +6636,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 24 eventi nell'ultimo mese",
-        "date": "2026-12-07",
+        "title": "Attivita Sismica Significativa: 25 eventi nell'ultimo mese",
+        "date": "2026-12-08",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
