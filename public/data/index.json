@@ -3,62 +3,62 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-12-09T20:33:17.645997+00:00",
+    "generated_at": "2026-12-10T22:21:48.692593+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
-    "effective_expected_years": 490.6,
-    "effective_expected_days": 179196,
+    "effective_expected_years": 497.8,
+    "effective_expected_days": 181819,
     "future_potential_lost_pct": 99.75,
-    "daily_delta_days_vs_norm": -28266
+    "daily_delta_days_vs_norm": -25643
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.0029443746165239704,
-      "percentage_str": "0.294%",
-      "odds_str": "1 su 340",
-      "delta_vs_baseline": 0.0004141770638689257,
+      "probability": 0.0029042256168124725,
+      "percentage_str": "0.290%",
+      "odds_str": "1 su 344",
+      "delta_vs_baseline": 0.00037402806415742784,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.020059748705108404,
-      "percentage_str": "2.01%",
-      "odds_str": "1 su 50",
-      "delta_vs_baseline": 0.002674504749851203,
+      "probability": 0.01978728868025481,
+      "percentage_str": "1.98%",
+      "odds_str": "1 su 51",
+      "delta_vs_baseline": 0.0024020447249976096,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.057298301793212825,
-      "percentage_str": "5.73%",
-      "odds_str": "1 su 17",
-      "delta_vs_baseline": 0.007610277800079168,
+      "probability": 0.05652688035996478,
+      "percentage_str": "5.65%",
+      "odds_str": "1 su 18",
+      "delta_vs_baseline": 0.006838856366831125,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.14860122865186298,
-      "percentage_str": "14.86%",
+      "probability": 0.14665823454432914,
+      "percentage_str": "14.67%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": 0.018815706895993767,
+      "delta_vs_baseline": 0.01687271278845992,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.18332445899617678,
-      "percentage_str": "18.33%",
-      "odds_str": "1 su 5",
-      "delta_vs_baseline": 0.02261724737957216,
+      "probability": 0.1809629097462656,
+      "percentage_str": "18.10%",
+      "odds_str": "1 su 6",
+      "delta_vs_baseline": 0.020255698129660993,
       "risk_tier": "ELEVATO"
     }
   },
   "systemic_fragility": {
-    "multiplier": 1.077,
-    "vix_percentile": 0.756
+    "multiplier": 1.062,
+    "vix_percentile": 0.707
   },
   "categories_breakdown": {
     "nuclear_war": {
@@ -66,11 +66,11 @@
       "category_name": "Guerra Nucleare & Conflitti",
       "baseline_100y": 0.001,
       "modulator": 1.167,
-      "prob_1y": 4.6e-05,
+      "prob_1y": 4.5e-05,
       "prob_5y": 0.00014,
       "prob_10y": 0.00025,
       "prob_50y": 0.0008,
-      "prob_100y": 0.0013,
+      "prob_100y": 0.0012,
       "percentile_driver": 0.709,
       "status_label": "TENSIONE"
     },
@@ -79,11 +79,11 @@
       "category_name": "Pandemie (Ingegnerizzate & Naturali)",
       "baseline_100y": 0.0334,
       "modulator": 1.15,
-      "prob_1y": 0.000827,
-      "prob_5y": 0.00414,
-      "prob_10y": 0.01241,
-      "prob_50y": 0.0331,
-      "prob_100y": 0.0414,
+      "prob_1y": 0.000816,
+      "prob_5y": 0.00408,
+      "prob_10y": 0.01224,
+      "prob_50y": 0.0326,
+      "prob_100y": 0.0408,
       "percentile_driver": 0.8,
       "status_label": "ELEVATA"
     },
@@ -118,11 +118,11 @@
       "category_name": "Intelligenza Artificiale non Allineata",
       "baseline_100y": 0.1,
       "modulator": 1.06,
-      "prob_1y": 0.001712,
-      "prob_5y": 0.0137,
-      "prob_10y": 0.03995,
-      "prob_50y": 0.097,
-      "prob_100y": 0.1141,
+      "prob_1y": 0.001689,
+      "prob_5y": 0.01351,
+      "prob_10y": 0.0394,
+      "prob_50y": 0.0957,
+      "prob_100y": 0.1126,
       "percentile_driver": 0.7,
       "status_label": "ACCELERAZIONE"
     },
@@ -131,11 +131,11 @@
       "category_name": "Altri Rischi Antropogenici Non Previsti",
       "baseline_100y": 0.0333,
       "modulator": 1.0,
-      "prob_1y": 0.000359,
-      "prob_5y": 0.00215,
-      "prob_10y": 0.00538,
-      "prob_50y": 0.0233,
-      "prob_100y": 0.0359,
+      "prob_1y": 0.000354,
+      "prob_5y": 0.00212,
+      "prob_10y": 0.00531,
+      "prob_50y": 0.023,
+      "prob_100y": 0.0354,
       "percentile_driver": 0.5,
       "status_label": "COSTANTE"
     }
@@ -143,10 +143,6 @@
   "charts": {
     "systemic_fragility": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-11",
-          "value": 16.4
-        },
         {
           "date": "2025-07-14",
           "value": 17.2
@@ -1602,15 +1598,15 @@
         {
           "date": "2026-12-08",
           "value": 21.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 20.73
         }
       ]
     },
     "climate_biosphere": {
       "co2_chart": [
-        {
-          "date": "2025-07-16",
-          "value": 427.83
-        },
         {
           "date": "2025-07-17",
           "value": 428.42
@@ -3066,13 +3062,13 @@
         {
           "date": "2026-12-08",
           "value": 431.34
+        },
+        {
+          "date": "2026-12-09",
+          "value": 430.85
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-09",
-          "value": 10.633
-        },
         {
           "date": "2025-12-10",
           "value": 10.703
@@ -4527,7 +4523,11 @@
         },
         {
           "date": "2026-12-08",
-          "value": 10.534
+          "value": 10.551
+        },
+        {
+          "date": "2026-12-09",
+          "value": 10.503
         }
       ]
     },
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-12-02T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-02T03:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-12-02T06:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-02T09:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-02T12:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-12-02T15:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-02T18:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-02T21:00",
-          "value": 1.67
-        },
-        {
           "date": "2026-12-03T00:00",
           "value": 1.0
         },
@@ -6244,6 +6212,42 @@
         {
           "date": "2026-12-09T15:00",
           "value": 2.0
+        },
+        {
+          "date": "2026-12-09T18:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-09T21:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-10T00:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-10T03:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-10T06:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-10T09:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-10T12:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-10T15:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-10T18:00",
+          "value": 1.33
         }
       ]
     }
@@ -6251,8 +6255,8 @@
   "news_feed": {
     "systemic_fragility": [
       {
-        "title": "Indice VIX a quota 21.83 (TENSIONE MODERATA)",
-        "date": "2026-12-08",
+        "title": "Indice VIX a quota 20.73 (TENSIONE MODERATA)",
+        "date": "2026-12-09",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "TENSIONE MODERATA: mercati in allerta per rischi macroeconomici e geopolitici latenti.",
@@ -6268,11 +6272,11 @@
     ],
     "climate_biosphere": [
       {
-        "title": "Concentrazione CO2 a quota 431.3 ppm a Mauna Loa",
-        "date": "2026-12-08",
+        "title": "Concentrazione CO2 a quota 430.9 ppm a Mauna Loa",
+        "date": "2026-12-09",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.34 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 430.85 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6283,11 +6287,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 10.53 milioni di kmq",
-        "date": "2026-12-08",
+        "title": "Estensione ghiaccio marino artico: 10.50 milioni di kmq",
+        "date": "2026-12-09",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.53 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 10.50 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6500,8 +6504,8 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 3.3)",
-        "date": "2026-12-09",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.3 (Picco 3.3)",
+        "date": "2026-12-10",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=3.33): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6516,7 +6520,7 @@
       },
       {
         "title": "Attivita Sismica Significativa: 24 eventi nell'ultimo mese",
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
@@ -6556,5 +6560,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~179.196 giorni (~491 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.294%. 5y: 2.01%. 10y: 5.73%. 50y: 14.86%. 100y: 18.33%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~181.819 giorni (~498 anni). con un'erosione del 99.8% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.290%. 5y: 1.98%. 10y: 5.65%. 50y: 14.67%. 100y: 18.10%."
 }
