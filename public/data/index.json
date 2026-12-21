@@ -3,7 +3,7 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-12-20T11:55:46.870848+00:00",
+    "generated_at": "2026-12-21T14:52:15.781291+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
@@ -17,42 +17,42 @@
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.0025511660286342552,
+      "probability": 0.002551164841029019,
       "percentage_str": "0.255%",
       "odds_str": "1 su 392",
-      "delta_vs_baseline": 2.0968475979210588e-05,
+      "delta_vs_baseline": 2.0967288373974213e-05,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.017765174408060913,
+      "probability": 0.017765159789059015,
       "percentage_str": "1.78%",
       "odds_str": "1 su 56",
-      "delta_vs_baseline": 0.00037993045280371174,
+      "delta_vs_baseline": 0.0003799158338018138,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.05085671162760019,
+      "probability": 0.050856666420114216,
       "percentage_str": "5.09%",
       "odds_str": "1 su 20",
-      "delta_vs_baseline": 0.0011686876344665365,
+      "delta_vs_baseline": 0.0011686424269805595,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.13238949969978908,
+      "probability": 0.13238918959215062,
       "percentage_str": "13.24%",
       "odds_str": "1 su 8",
-      "delta_vs_baseline": 0.0026039779439198663,
+      "delta_vs_baseline": 0.002603667836281409,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.16354386879330296,
+      "probability": 0.16354337028738963,
       "percentage_str": "16.35%",
       "odds_str": "1 su 6",
-      "delta_vs_baseline": 0.002836657176698343,
+      "delta_vs_baseline": 0.002836158670785016,
       "risk_tier": "ELEVATO"
     }
   },
@@ -91,13 +91,13 @@
       "category_id": "climate",
       "category_name": "Collasso Climatico ed Ecosistemico",
       "baseline_100y": 0.001,
-      "modulator": 1.106,
+      "modulator": 1.105,
       "prob_1y": 2e-06,
       "prob_5y": 3e-05,
       "prob_10y": 9e-05,
       "prob_50y": 0.0007,
       "prob_100y": 0.0011,
-      "percentile_driver": 0.764,
+      "percentile_driver": 0.762,
       "status_label": "NORMALE"
     },
     "cosmic": {
@@ -1608,14 +1608,6 @@
     "climate_biosphere": {
       "co2_chart": [
         {
-          "date": "2025-07-29",
-          "value": 426.67
-        },
-        {
-          "date": "2025-07-30",
-          "value": 426.76
-        },
-        {
           "date": "2025-07-31",
           "value": 426.81
         },
@@ -3066,13 +3058,17 @@
         {
           "date": "2026-12-18",
           "value": 431.32
+        },
+        {
+          "date": "2026-12-19",
+          "value": 430.57
+        },
+        {
+          "date": "2026-12-20",
+          "value": 430.68
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-20",
-          "value": 11.646
-        },
         {
           "date": "2025-12-21",
           "value": 11.603
@@ -4528,6 +4524,10 @@
         {
           "date": "2026-12-19",
           "value": 11.512
+        },
+        {
+          "date": "2026-12-20",
+          "value": 11.537
         }
       ]
     },
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-12-13T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-13T03:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-12-13T06:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-12-13T09:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-12-13T12:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-12-13T15:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-13T18:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-13T21:00",
-          "value": 2.0
-        },
-        {
           "date": "2026-12-14T00:00",
           "value": 2.67
         },
@@ -6232,6 +6200,42 @@
         {
           "date": "2026-12-20T06:00",
           "value": 1.33
+        },
+        {
+          "date": "2026-12-20T09:00",
+          "value": 0.33
+        },
+        {
+          "date": "2026-12-20T12:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-20T15:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-20T18:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-20T21:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-21T00:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-21T03:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-21T06:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-21T09:00",
+          "value": 2.33
         }
       ]
     }
@@ -6256,11 +6260,11 @@
     ],
     "climate_biosphere": [
       {
-        "title": "Concentrazione CO2 a quota 431.3 ppm a Mauna Loa",
-        "date": "2026-12-18",
+        "title": "Concentrazione CO2 a quota 430.7 ppm a Mauna Loa",
+        "date": "2026-12-20",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.32 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 430.68 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6271,11 +6275,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 11.51 milioni di kmq",
-        "date": "2026-12-19",
+        "title": "Estensione ghiaccio marino artico: 11.54 milioni di kmq",
+        "date": "2026-12-20",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.51 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.54 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6398,8 +6402,8 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.3 (Picco 3.7)",
-        "date": "2026-12-20",
+        "title": "Monitoraggio Clima Spaziale: Kp a 2.3 (Picco 3.7)",
+        "date": "2026-12-21",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=3.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6413,11 +6417,11 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 24 eventi nell'ultimo mese",
-        "date": "2026-12-20",
+        "title": "Attivita Sismica Significativa: 21 eventi nell'ultimo mese",
+        "date": "2026-12-21",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
-        "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
+        "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 274 km ESE of Attu Station, Alaska.",
         "category": "Rischi Naturali e Cosmici",
         "severity": 3,
         "tags": [

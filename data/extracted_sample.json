@@ -1538,16 +1538,14 @@
         "metric_id": "co2_mauna_loa",
         "name": "Concentrazione Atmosferica CO2 (Mauna Loa)",
         "unit": "ppm",
-        "current_value": 431.32,
-        "current_date": "2026-12-18",
-        "total_records": 16061,
+        "current_value": 430.68,
+        "current_date": "2026-12-20",
+        "total_records": 16063,
         "min_value": 326.06,
         "max_value": 433.95,
-        "mean_value": 375.3,
-        "percentile_5y": 0.997,
+        "mean_value": 375.31,
+        "percentile_5y": 0.995,
         "sparkline": [
-          428.64,
-          428.3,
           429.88,
           429.08,
           428.69,
@@ -1575,22 +1573,23 @@
           430.52,
           430.63,
           430.78,
-          431.32
+          431.32,
+          430.57,
+          430.68
         ]
       },
       "sea_ice": {
         "metric_id": "arctic_sea_ice",
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
-        "current_value": 11.51,
-        "current_date": "2026-12-19",
-        "total_records": 15936,
+        "current_value": 11.54,
+        "current_date": "2026-12-20",
+        "total_records": 15937,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
-        "percentile_5y": 0.531,
+        "percentile_5y": 0.53,
         "sparkline": [
-          9.07,
           9.09,
           9.18,
           9.23,
@@ -1619,20 +1618,13 @@
           11.1,
           11.34,
           11.34,
-          11.51
+          11.51,
+          11.54
         ]
       }
     },
     "time_series": {
       "co2_chart": [
-        {
-          "date": "2025-07-29",
-          "value": 426.67
-        },
-        {
-          "date": "2025-07-30",
-          "value": 426.76
-        },
         {
           "date": "2025-07-31",
           "value": 426.81
@@ -3084,13 +3076,17 @@
         {
           "date": "2026-12-18",
           "value": 431.32
+        },
+        {
+          "date": "2026-12-19",
+          "value": 430.57
+        },
+        {
+          "date": "2026-12-20",
+          "value": 430.68
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-20",
-          "value": 11.646
-        },
         {
           "date": "2025-12-21",
           "value": 11.603
@@ -4546,16 +4542,20 @@
         {
           "date": "2026-12-19",
           "value": 11.512
+        },
+        {
+          "date": "2026-12-20",
+          "value": 11.537
         }
       ]
     },
     "news_items": [
       {
-        "title": "Concentrazione CO2 a quota 431.3 ppm a Mauna Loa",
-        "date": "2026-12-18",
+        "title": "Concentrazione CO2 a quota 430.7 ppm a Mauna Loa",
+        "date": "2026-12-20",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.32 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 430.68 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -4566,11 +4566,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 11.51 milioni di kmq",
-        "date": "2026-12-19",
+        "title": "Estensione ghiaccio marino artico: 11.54 milioni di kmq",
+        "date": "2026-12-20",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.51 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.54 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -4595,7 +4595,7 @@
         "total_records": 15323,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.39,
+        "mean_value": 144.41,
         "percentile_5y": 0.099,
         "sparkline": [
           60.23,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 6.0,
-        "current_date": "2026-12-20",
+        "current_date": "2026-12-21",
         "total_records": 6,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6236,23 +6236,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 1.33,
-        "current_date": "2026-12-20",
-        "total_records": 59,
-        "min_value": 0.0,
+        "current_value": 2.33,
+        "current_date": "2026-12-21",
+        "total_records": 60,
+        "min_value": 0.33,
         "max_value": 3.67,
-        "mean_value": 1.58,
+        "mean_value": 1.72,
         "percentile_5y": 0.408,
         "sparkline": [
-          2.0,
-          1.67,
-          1.67,
-          1.67,
-          1.33,
-          1.33,
-          1.33,
-          1.33,
-          1.67,
           0.33,
           2.33,
           0.33,
@@ -6273,44 +6264,21 @@
           1.33,
           1.67,
           1.0,
-          1.33
+          1.33,
+          0.33,
+          0.67,
+          1.0,
+          1.33,
+          3.0,
+          2.33,
+          2.33,
+          1.0,
+          2.33
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-12-13T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-13T03:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-12-13T06:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-12-13T09:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-12-13T12:00",
-          "value": 0.0
-        },
-        {
-          "date": "2026-12-13T15:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-13T18:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-13T21:00",
-          "value": 2.0
-        },
         {
           "date": "2026-12-14T00:00",
           "value": 2.67
@@ -6514,13 +6482,49 @@
         {
           "date": "2026-12-20T06:00",
           "value": 1.33
+        },
+        {
+          "date": "2026-12-20T09:00",
+          "value": 0.33
+        },
+        {
+          "date": "2026-12-20T12:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-20T15:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-20T18:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-20T21:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-21T00:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-21T03:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-21T06:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-21T09:00",
+          "value": 2.33
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.3 (Picco 3.7)",
-        "date": "2026-12-20",
+        "title": "Monitoraggio Clima Spaziale: Kp a 2.3 (Picco 3.7)",
+        "date": "2026-12-21",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=3.67): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6534,11 +6538,11 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 24 eventi nell'ultimo mese",
-        "date": "2026-12-20",
+        "title": "Attivita Sismica Significativa: 21 eventi nell'ultimo mese",
+        "date": "2026-12-21",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
-        "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 295 km ESE of Attu Station, Alaska.",
+        "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 274 km ESE of Attu Station, Alaska.",
         "category": "Rischi Naturali e Cosmici",
         "severity": 3,
         "tags": [
