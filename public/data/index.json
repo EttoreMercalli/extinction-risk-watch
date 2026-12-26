@@ -3,57 +3,57 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-12-25T13:29:35.216536+00:00",
+    "generated_at": "2026-12-26T12:48:21.824990+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
-    "effective_expected_years": 631.5,
-    "effective_expected_days": 230642,
-    "future_potential_lost_pct": 99.68,
-    "daily_delta_days_vs_norm": 23180
+    "effective_expected_years": 607.2,
+    "effective_expected_days": 221786,
+    "future_potential_lost_pct": 99.7,
+    "daily_delta_days_vs_norm": 14324
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.002259280172277056,
-      "percentage_str": "0.226%",
-      "odds_str": "1 su 443",
-      "delta_vs_baseline": -0.0002709173803779885,
+      "probability": 0.0023807569036052856,
+      "percentage_str": "0.238%",
+      "odds_str": "1 su 420",
+      "delta_vs_baseline": -0.00014944064904975907,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.015806562354746978,
-      "percentage_str": "1.58%",
-      "odds_str": "1 su 63",
-      "delta_vs_baseline": -0.0015786816005102233,
+      "probability": 0.016406795172662414,
+      "percentage_str": "1.64%",
+      "odds_str": "1 su 61",
+      "delta_vs_baseline": -0.0009784487825947874,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.04508876301318643,
-      "percentage_str": "4.51%",
-      "odds_str": "1 su 22",
-      "delta_vs_baseline": -0.004599260979947228,
+      "probability": 0.046843914356008765,
+      "percentage_str": "4.68%",
+      "odds_str": "1 su 21",
+      "delta_vs_baseline": -0.002844109637124892,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.11785712477164123,
-      "percentage_str": "11.79%",
+      "probability": 0.12223110821479255,
+      "percentage_str": "12.22%",
       "odds_str": "1 su 8",
-      "delta_vs_baseline": -0.011928396984227985,
+      "delta_vs_baseline": -0.0075544135410766655,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.14591482900264674,
-      "percentage_str": "14.59%",
+      "probability": 0.15123312993003846,
+      "percentage_str": "15.12%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": -0.014792382613957877,
-      "risk_tier": "MODERATO"
+      "delta_vs_baseline": -0.00947408168656616,
+      "risk_tier": "ELEVATO"
     }
   },
   "systemic_fragility": {
@@ -78,13 +78,13 @@
       "category_id": "pandemics",
       "category_name": "Pandemie (Ingegnerizzate & Naturali)",
       "baseline_100y": 0.0334,
-      "modulator": 0.75,
-      "prob_1y": 0.000456,
-      "prob_5y": 0.00228,
-      "prob_10y": 0.00685,
-      "prob_50y": 0.0183,
-      "prob_100y": 0.0228,
-      "percentile_driver": 0.0,
+      "modulator": 0.95,
+      "prob_1y": 0.000578,
+      "prob_5y": 0.00289,
+      "prob_10y": 0.00867,
+      "prob_50y": 0.0231,
+      "prob_100y": 0.0289,
+      "percentile_driver": 0.4,
       "status_label": "NORMALE"
     },
     "climate": {
@@ -1608,10 +1608,6 @@
     "climate_biosphere": {
       "co2_chart": [
         {
-          "date": "2025-08-03",
-          "value": 425.76
-        },
-        {
           "date": "2025-08-04",
           "value": 425.55
         },
@@ -3066,6 +3062,10 @@
         {
           "date": "2026-12-23",
           "value": 431.07
+        },
+        {
+          "date": "2026-12-24",
+          "value": 431.02
         }
       ],
       "sea_ice_chart": [
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-12-18T00:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-12-18T03:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-18T06:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-12-18T09:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-18T12:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-12-18T15:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-18T18:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-18T21:00",
-          "value": 0.67
-        },
-        {
           "date": "2026-12-19T00:00",
           "value": 0.67
         },
@@ -6236,6 +6204,38 @@
         {
           "date": "2026-12-25T09:00",
           "value": 2.33
+        },
+        {
+          "date": "2026-12-25T12:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-25T15:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-25T18:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-25T21:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-26T00:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-26T03:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-26T06:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-26T09:00",
+          "value": 1.0
         }
       ]
     }
@@ -6260,11 +6260,11 @@
     ],
     "climate_biosphere": [
       {
-        "title": "Concentrazione CO2 a quota 431.1 ppm a Mauna Loa",
-        "date": "2026-12-23",
+        "title": "Concentrazione CO2 a quota 431.0 ppm a Mauna Loa",
+        "date": "2026-12-24",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.07 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 431.02 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6308,10 +6308,102 @@
         ]
       }
     ],
+    "pandemics_biosecurity": [
+      {
+        "title": "Allerta OMS: Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+        "date": "2026-11-23",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2026-DON628",
+        "summary": "In October 2026, a cluster of four AFP cases was identified in three closely linked communities in Al-Mayadin District, Deir Ez Zor Governorate. The affected children were aged between six and 13 mont",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Sudan virus disease – Uganda",
+        "date": "2025-02-01",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2025-DON555",
+        "summary": "On 30 January 2025, the Ministry of Health of Uganda declared an outbreak of Sudan virus disease (SVD) following confirmation from three national reference laboratories.The confirmed case was an adult",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Poliomyelitis - Indonesia",
+        "date": "2024-03-13",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2005DON123",
+        "summary": "22 new polio cases were confirmed in Indonesia, bringing the total number of cases to 122. The new cases are from West Java province.Recently confirmed cases in Sumatra and Central Java occurred outsi",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 2,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Typhoid fever - Democratic Republic of the Congo",
+        "date": "2024-03-12",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2005DON106",
+        "summary": "From 27 September 2004 - 11 January 2005, WHO has received reports of a total of 42 564 cases and 214 deaths (case fatality ratio, 0.5%), and 696 severe cases of intestinal perforation in Kinshasa. (<",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 2,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Influenza A (H5N1) virus - China",
+        "date": "2024-03-07",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2007DON075",
+        "summary": "The Ministry of Health in China has reported a new case of human infection with the H5N1 avian influenza virus. The case was confirmed by the national laboratory on 23 May.The 19-year old male soldier",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Avian Influenza A (H5N1) - Cambodia",
+        "date": "2024-02-08",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2024-DON501",
+        "summary": "Between 26 and 28 January 2024, the Cambodia IHR NFP notified WHO of two confirmed cases of human infection with avian influenza A (H5N1) virus. These cases were reported from Kampong Trabek district,",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      }
+    ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 2.3 (Picco 5.7)",
-        "date": "2026-12-25",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.0 (Picco 5.7)",
+        "date": "2026-12-26",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "TEMPESTA SOLARE MINORE (Kp=5.67): aurore boreali visibili, attivita solare moderata.",
@@ -6326,7 +6418,7 @@
       },
       {
         "title": "Attivita Sismica Significativa: 18 eventi nell'ultimo mese",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 274 km ESE of Attu Station, Alaska.",
@@ -6366,5 +6458,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~230.642 giorni (~631 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.226%. 5y: 1.58%. 10y: 4.51%. 50y: 11.79%. 100y: 14.59%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~221.786 giorni (~607 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.238%. 5y: 1.64%. 10y: 4.68%. 50y: 12.22%. 100y: 15.12%."
 }
