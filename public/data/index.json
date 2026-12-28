@@ -3,101 +3,101 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-12-27T12:59:00.776852+00:00",
+    "generated_at": "2026-12-28T16:12:24.959263+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
-    "effective_expected_years": 631.5,
-    "effective_expected_days": 230640,
-    "future_potential_lost_pct": 99.68,
-    "daily_delta_days_vs_norm": 23178
+    "effective_expected_years": 607.4,
+    "effective_expected_days": 221839,
+    "future_potential_lost_pct": 99.7,
+    "daily_delta_days_vs_norm": 14377
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.002259282717039901,
-      "percentage_str": "0.226%",
-      "odds_str": "1 su 443",
-      "delta_vs_baseline": -0.0002709148356151436,
+      "probability": 0.0023733970682183747,
+      "percentage_str": "0.237%",
+      "odds_str": "1 su 421",
+      "delta_vs_baseline": -0.00015680048443666994,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.015806593733095675,
-      "percentage_str": "1.58%",
-      "odds_str": "1 su 63",
-      "delta_vs_baseline": -0.0015786502221615262,
+      "probability": 0.016394161194335344,
+      "percentage_str": "1.64%",
+      "odds_str": "1 su 61",
+      "delta_vs_baseline": -0.0009910827609218575,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.045088860441801826,
-      "percentage_str": "4.51%",
-      "odds_str": "1 su 22",
-      "delta_vs_baseline": -0.004599163551331831,
+      "probability": 0.04684121662183749,
+      "percentage_str": "4.68%",
+      "odds_str": "1 su 21",
+      "delta_vs_baseline": -0.0028468073712961672,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.11785780015444347,
-      "percentage_str": "11.79%",
+      "probability": 0.12221612684827354,
+      "percentage_str": "12.22%",
       "odds_str": "1 su 8",
-      "delta_vs_baseline": -0.011927721601425745,
+      "delta_vs_baseline": -0.007569394907595672,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.1459159192753472,
-      "percentage_str": "14.59%",
+      "probability": 0.15120046785637575,
+      "percentage_str": "15.12%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": -0.014791292341257423,
-      "risk_tier": "MODERATO"
+      "delta_vs_baseline": -0.009506743760228864,
+      "risk_tier": "ELEVATO"
     }
   },
   "systemic_fragility": {
     "multiplier": 0.911,
-    "vix_percentile": 0.203
+    "vix_percentile": 0.204
   },
   "categories_breakdown": {
     "nuclear_war": {
       "category_id": "nuclear_war",
       "category_name": "Guerra Nucleare & Conflitti",
       "baseline_100y": 0.001,
-      "modulator": 1.309,
-      "prob_1y": 5e-05,
-      "prob_5y": 0.00014,
-      "prob_10y": 0.00024,
-      "prob_50y": 0.0008,
-      "prob_100y": 0.0012,
-      "percentile_driver": 0.886,
+      "modulator": 1.206,
+      "prob_1y": 4.1e-05,
+      "prob_5y": 0.00012,
+      "prob_10y": 0.00022,
+      "prob_50y": 0.0007,
+      "prob_100y": 0.0011,
+      "percentile_driver": 0.757,
       "status_label": "TENSIONE"
     },
     "pandemics": {
       "category_id": "pandemics",
       "category_name": "Pandemie (Ingegnerizzate & Naturali)",
       "baseline_100y": 0.0334,
-      "modulator": 0.75,
-      "prob_1y": 0.000456,
-      "prob_5y": 0.00228,
-      "prob_10y": 0.00685,
-      "prob_50y": 0.0183,
-      "prob_100y": 0.0228,
-      "percentile_driver": 0.0,
+      "modulator": 0.95,
+      "prob_1y": 0.000578,
+      "prob_5y": 0.00289,
+      "prob_10y": 0.00867,
+      "prob_50y": 0.0231,
+      "prob_100y": 0.0289,
+      "percentile_driver": 0.4,
       "status_label": "NORMALE"
     },
     "climate": {
       "category_id": "climate",
       "category_name": "Collasso Climatico ed Ecosistemico",
       "baseline_100y": 0.001,
-      "modulator": 1.101,
+      "modulator": 1.099,
       "prob_1y": 2e-06,
       "prob_5y": 3e-05,
       "prob_10y": 8e-05,
       "prob_50y": 0.0006,
       "prob_100y": 0.001,
-      "percentile_driver": 0.752,
+      "percentile_driver": 0.748,
       "status_label": "NORMALE"
     },
     "cosmic": {
@@ -118,9 +118,9 @@
       "category_name": "Intelligenza Artificiale non Allineata",
       "baseline_100y": 0.1,
       "modulator": 1.06,
-      "prob_1y": 0.001448,
+      "prob_1y": 0.001449,
       "prob_5y": 0.01159,
-      "prob_10y": 0.03379,
+      "prob_10y": 0.03381,
       "prob_50y": 0.0821,
       "prob_100y": 0.0966,
       "percentile_driver": 0.7,
@@ -1608,14 +1608,6 @@
     "climate_biosphere": {
       "co2_chart": [
         {
-          "date": "2025-08-05",
-          "value": 426.29
-        },
-        {
-          "date": "2025-08-06",
-          "value": 426.48
-        },
-        {
           "date": "2025-08-07",
           "value": 425.64
         },
@@ -3066,13 +3058,17 @@
         {
           "date": "2026-12-25",
           "value": 431.74
+        },
+        {
+          "date": "2026-12-26",
+          "value": 431.27
+        },
+        {
+          "date": "2026-12-27",
+          "value": 431.31
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-27",
-          "value": 12.315
-        },
         {
           "date": "2025-12-28",
           "value": 12.359
@@ -4528,39 +4524,15 @@
         {
           "date": "2026-12-26",
           "value": 11.803
+        },
+        {
+          "date": "2026-12-27",
+          "value": 11.896
         }
       ]
     },
     "geopolitics_nuclear": {
       "gpr_daily_chart": [
-        {
-          "date": "2025-12-22",
-          "value": 106.6277084350586
-        },
-        {
-          "date": "2025-12-23",
-          "value": 97.63357543945312
-        },
-        {
-          "date": "2025-12-24",
-          "value": 134.29327392578125
-        },
-        {
-          "date": "2025-12-25",
-          "value": 147.22523498535156
-        },
-        {
-          "date": "2025-12-26",
-          "value": 144.02468872070312
-        },
-        {
-          "date": "2025-12-27",
-          "value": 223.72462463378906
-        },
-        {
-          "date": "2025-12-28",
-          "value": 79.82090759277344
-        },
         {
           "date": "2025-12-29",
           "value": 62.946659088134766
@@ -5759,7 +5731,7 @@
         },
         {
           "date": "2026-10-24",
-          "value": 136.7091522216797
+          "value": 110.41893005371094
         },
         {
           "date": "2026-10-25",
@@ -5875,160 +5847,156 @@
         },
         {
           "date": "2026-11-22",
-          "value": 137.30850219726562
+          "value": 102.98137664794922
         },
         {
           "date": "2026-11-23",
-          "value": 161.1955108642578
+          "value": 172.37342834472656
         },
         {
           "date": "2026-11-24",
-          "value": 105.25916290283203
+          "value": 96.09838104248047
         },
         {
           "date": "2026-11-25",
-          "value": 121.10462188720703
+          "value": 122.92731475830078
         },
         {
           "date": "2026-11-26",
-          "value": 197.17665100097656
+          "value": 148.9779052734375
         },
         {
           "date": "2026-11-27",
-          "value": 216.3988800048828
+          "value": 160.52090454101562
         },
         {
           "date": "2026-11-28",
-          "value": 126.4942398071289
+          "value": 81.07682800292969
         },
         {
           "date": "2026-11-29",
-          "value": 77.4869613647461
+          "value": 67.80109405517578
         },
         {
           "date": "2026-11-30",
-          "value": 117.70545196533203
+          "value": 100.890380859375
         },
         {
           "date": "2026-12-01",
-          "value": 130.9619903564453
+          "value": 115.55469512939453
         },
         {
           "date": "2026-12-02",
-          "value": 182.47195434570312
+          "value": 154.3993377685547
         },
         {
           "date": "2026-12-03",
-          "value": 97.02081298828125
+          "value": 83.16069793701172
         },
         {
           "date": "2026-12-04",
-          "value": 123.545654296875
+          "value": 108.1024398803711
         },
         {
           "date": "2026-12-05",
-          "value": 184.41099548339844
+          "value": 157.09083557128906
         },
         {
           "date": "2026-12-06",
-          "value": 147.22523498535156
+          "value": 128.82208251953125
         },
         {
           "date": "2026-12-07",
-          "value": 180.52139282226562
+          "value": 153.4431915283203
         },
         {
           "date": "2026-12-08",
-          "value": 146.25022888183594
+          "value": 124.31269836425781
         },
         {
           "date": "2026-12-09",
-          "value": 132.50270080566406
+          "value": 111.58122253417969
         },
         {
           "date": "2026-12-10",
-          "value": 195.2987823486328
+          "value": 165.2528076171875
         },
         {
           "date": "2026-12-11",
-          "value": 212.42919921875
+          "value": 185.87554931640625
         },
         {
           "date": "2026-12-12",
-          "value": 105.88116455078125
+          "value": 90.75527954101562
         },
         {
           "date": "2026-12-13",
-          "value": 110.72650146484375
+          "value": 92.52982330322266
         },
         {
           "date": "2026-12-14",
-          "value": 122.99137878417969
+          "value": 106.85701751708984
         },
         {
           "date": "2026-12-15",
-          "value": 235.03805541992188
+          "value": 207.0354766845703
         },
         {
           "date": "2026-12-16",
-          "value": 159.72549438476562
+          "value": 139.7707977294922
         },
         {
           "date": "2026-12-17",
-          "value": 125.9813232421875
+          "value": 111.65958404541016
         },
         {
           "date": "2026-12-18",
-          "value": 130.57839965820312
+          "value": 103.51773834228516
         },
         {
           "date": "2026-12-19",
-          "value": 148.44053649902344
+          "value": 125.89331817626953
         },
         {
           "date": "2026-12-20",
-          "value": 94.10704040527344
+          "value": 85.66985321044922
         },
         {
           "date": "2026-12-21",
-          "value": 214.8692626953125
+          "value": 174.76376342773438
+        },
+        {
+          "date": "2026-12-22",
+          "value": 99.68375396728516
+        },
+        {
+          "date": "2026-12-23",
+          "value": 97.20853424072266
+        },
+        {
+          "date": "2026-12-24",
+          "value": 159.5287628173828
+        },
+        {
+          "date": "2026-12-25",
+          "value": 162.38076782226562
+        },
+        {
+          "date": "2026-12-26",
+          "value": 137.26109313964844
+        },
+        {
+          "date": "2026-12-27",
+          "value": 133.39198303222656
+        },
+        {
+          "date": "2026-12-28",
+          "value": 175.66647338867188
         }
       ]
     },
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-12-20T00:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-12-20T03:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-20T06:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-20T09:00",
-          "value": 0.33
-        },
-        {
-          "date": "2026-12-20T12:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-20T15:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-20T18:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-20T21:00",
-          "value": 3.0
-        },
         {
           "date": "2026-12-21T00:00",
           "value": 2.33
@@ -6236,6 +6204,42 @@
         {
           "date": "2026-12-27T09:00",
           "value": 1.33
+        },
+        {
+          "date": "2026-12-27T12:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-27T15:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-27T18:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-27T21:00",
+          "value": 1.67
+        },
+        {
+          "date": "2026-12-28T00:00",
+          "value": 1.0
+        },
+        {
+          "date": "2026-12-28T03:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-28T06:00",
+          "value": 0.67
+        },
+        {
+          "date": "2026-12-28T09:00",
+          "value": 1.33
+        },
+        {
+          "date": "2026-12-28T12:00",
+          "value": 2.0
         }
       ]
     }
@@ -6260,11 +6264,11 @@
     ],
     "climate_biosphere": [
       {
-        "title": "Concentrazione CO2 a quota 431.7 ppm a Mauna Loa",
-        "date": "2026-12-25",
+        "title": "Concentrazione CO2 a quota 431.3 ppm a Mauna Loa",
+        "date": "2026-12-27",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.74 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 431.31 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -6275,11 +6279,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 11.80 milioni di kmq",
-        "date": "2026-12-26",
+        "title": "Estensione ghiaccio marino artico: 11.90 milioni di kmq",
+        "date": "2026-12-27",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.80 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.90 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6292,13 +6296,13 @@
     ],
     "geopolitics_nuclear": [
       {
-        "title": "Indice di Rischio Geopolitico GPR a quota 214.9 (TENSIONE GEOPOLITICA ACUTA)",
-        "date": "2026-12-21",
+        "title": "Indice di Rischio Geopolitico GPR a quota 175.7 (RISCHIO GEOPOLITICO ELEVATO)",
+        "date": "2026-12-28",
         "source": "Federal Reserve Board / Matteo Iacoviello",
         "url": "https://www.matteoiacoviello.com/gpr.htm",
-        "summary": "TENSIONE GEOPOLITICA ACUTA: frequenza anomala di minacce militari e crisi internazionali nei media globali. Ultimi eventi tracciati: 2022-02-25: Russia / Ukraine Tensions",
+        "summary": "RISCHIO GEOPOLITICO ELEVATO: attriti diplomatici e conflitti regionali attivi. Ultimi eventi tracciati: 2022-02-25: Russia / Ukraine Tensions",
         "category": "Guerra Nucleare e Geopolitica",
-        "severity": 4,
+        "severity": 3,
         "tags": [
           "Geopolitica",
           "Guerra",
@@ -6308,10 +6312,102 @@
         ]
       }
     ],
+    "pandemics_biosecurity": [
+      {
+        "title": "Allerta OMS: Circulating vaccine-derived poliovirus type 1 – Syrian Arab Republic",
+        "date": "2026-11-23",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2026-DON628",
+        "summary": "In October 2026, a cluster of four AFP cases was identified in three closely linked communities in Al-Mayadin District, Deir Ez Zor Governorate. The affected children were aged between six and 13 mont",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Sudan virus disease – Uganda",
+        "date": "2025-02-01",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2025-DON555",
+        "summary": "On 30 January 2025, the Ministry of Health of Uganda declared an outbreak of Sudan virus disease (SVD) following confirmation from three national reference laboratories.The confirmed case was an adult",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Poliomyelitis - Indonesia",
+        "date": "2024-03-13",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2005DON123",
+        "summary": "22 new polio cases were confirmed in Indonesia, bringing the total number of cases to 122. The new cases are from West Java province.Recently confirmed cases in Sumatra and Central Java occurred outsi",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 2,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Typhoid fever - Democratic Republic of the Congo",
+        "date": "2024-03-12",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2005DON106",
+        "summary": "From 27 September 2004 - 11 January 2005, WHO has received reports of a total of 42 564 cases and 214 deaths (case fatality ratio, 0.5%), and 696 severe cases of intestinal perforation in Kinshasa. (<",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 2,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Influenza A (H5N1) virus - China",
+        "date": "2024-03-07",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2007DON075",
+        "summary": "The Ministry of Health in China has reported a new case of human infection with the H5N1 avian influenza virus. The case was confirmed by the national laboratory on 23 May.The 19-year old male soldier",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      },
+      {
+        "title": "Allerta OMS: Avian Influenza A (H5N1) - Cambodia",
+        "date": "2024-02-08",
+        "source": "Organizzazione Mondiale della Sanità (OMS)",
+        "url": "https://www.who.int/2024-DON501",
+        "summary": "Between 26 and 28 January 2024, the Cambodia IHR NFP notified WHO of two confirmed cases of human infection with avian influenza A (H5N1) virus. These cases were reported from Kampong Trabek district,",
+        "category": "Pandemie e Rischi Biologici",
+        "severity": 3,
+        "tags": [
+          "OMS",
+          "Focolaio",
+          "Epidemia",
+          "Patogeni Emergenti"
+        ]
+      }
+    ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 1.3 (Picco 5.7)",
-        "date": "2026-12-27",
+        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 5.7)",
+        "date": "2026-12-28",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "TEMPESTA SOLARE MINORE (Kp=5.67): aurore boreali visibili, attivita solare moderata.",
@@ -6325,8 +6421,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 18 eventi nell'ultimo mese",
-        "date": "2026-12-27",
+        "title": "Attivita Sismica Significativa: 16 eventi nell'ultimo mese",
+        "date": "2026-12-28",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 274 km ESE of Attu Station, Alaska.",
@@ -6366,5 +6462,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~230.640 giorni (~631 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.226%. 5y: 1.58%. 10y: 4.51%. 50y: 11.79%. 100y: 14.59%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~221.839 giorni (~607 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.237%. 5y: 1.64%. 10y: 4.68%. 50y: 12.22%. 100y: 15.12%."
 }
