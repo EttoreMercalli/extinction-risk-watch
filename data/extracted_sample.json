@@ -7,15 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 14.82,
-        "current_date": "2026-12-24",
-        "total_records": 9345,
+        "current_value": 15.43,
+        "current_date": "2026-12-28",
+        "total_records": 9346,
         "min_value": 11.86,
         "max_value": 52.33,
         "mean_value": 19.12,
-        "percentile_5y": 0.204,
+        "percentile_5y": 0.27,
         "sparkline": [
-          19.3,
           22.91,
           25.46,
           24.56,
@@ -44,16 +43,13 @@
           17.0,
           17.35,
           15.68,
-          14.82
+          14.82,
+          15.43
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-29",
-          "value": 15.98
-        },
         {
           "date": "2025-07-30",
           "value": 15.48
@@ -1509,13 +1505,17 @@
         {
           "date": "2026-12-24",
           "value": 14.82
+        },
+        {
+          "date": "2026-12-28",
+          "value": 15.43
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 14.82 (STABILITÀ FINANZIARIA)",
-        "date": "2026-12-24",
+        "title": "Indice VIX a quota 15.43 (STABILITÀ FINANZIARIA)",
+        "date": "2026-12-28",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "STABILITÀ FINANZIARIA: volatilità contenuta, assenza di shock sistemici immediati sulla liquidità globale.",
@@ -1538,15 +1538,14 @@
         "metric_id": "co2_mauna_loa",
         "name": "Concentrazione Atmosferica CO2 (Mauna Loa)",
         "unit": "ppm",
-        "current_value": 431.31,
-        "current_date": "2026-12-27",
-        "total_records": 16070,
+        "current_value": 431.96,
+        "current_date": "2026-12-28",
+        "total_records": 16071,
         "min_value": 326.06,
         "max_value": 433.95,
         "mean_value": 375.33,
-        "percentile_5y": 0.997,
+        "percentile_5y": 0.998,
         "sparkline": [
-          430.81,
           430.8,
           431.02,
           430.98,
@@ -1575,22 +1574,22 @@
           431.02,
           431.74,
           431.27,
-          431.31
+          431.31,
+          431.96
         ]
       },
       "sea_ice": {
         "metric_id": "arctic_sea_ice",
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
-        "current_value": 11.9,
-        "current_date": "2026-12-27",
-        "total_records": 15944,
+        "current_value": 11.83,
+        "current_date": "2026-12-28",
+        "total_records": 15945,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
-        "percentile_5y": 0.499,
+        "percentile_5y": 0.504,
         "sparkline": [
-          9.54,
           9.68,
           9.8,
           10.04,
@@ -1619,16 +1618,13 @@
           11.87,
           11.99,
           11.8,
-          11.9
+          11.9,
+          11.83
         ]
       }
     },
     "time_series": {
       "co2_chart": [
-        {
-          "date": "2025-08-07",
-          "value": 425.64
-        },
         {
           "date": "2025-08-08",
           "value": 425.71
@@ -3084,13 +3080,13 @@
         {
           "date": "2026-12-27",
           "value": 431.31
+        },
+        {
+          "date": "2026-12-28",
+          "value": 431.96
         }
       ],
       "sea_ice_chart": [
-        {
-          "date": "2025-12-28",
-          "value": 12.359
-        },
         {
           "date": "2025-12-29",
           "value": 12.292
@@ -4546,16 +4542,20 @@
         {
           "date": "2026-12-27",
           "value": 11.896
+        },
+        {
+          "date": "2026-12-28",
+          "value": 11.832
         }
       ]
     },
     "news_items": [
       {
-        "title": "Concentrazione CO2 a quota 431.3 ppm a Mauna Loa",
-        "date": "2026-12-27",
+        "title": "Concentrazione CO2 a quota 432.0 ppm a Mauna Loa",
+        "date": "2026-12-28",
         "source": "NOAA Global Monitoring Laboratory",
         "url": "https://gml.noaa.gov/ccgg/trends/",
-        "summary": "L'osservatorio di Mauna Loa registra 431.31 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
+        "summary": "L'osservatorio di Mauna Loa registra 431.96 ppm. La concentrazione di anidride carbonica atmosferica resta vicina ai massimi storici dell'era umana, esercitando una costante pressione climatica globale.",
         "category": "Clima e Ambiente",
         "severity": 3,
         "tags": [
@@ -4566,11 +4566,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 11.90 milioni di kmq",
-        "date": "2026-12-27",
+        "title": "Estensione ghiaccio marino artico: 11.83 milioni di kmq",
+        "date": "2026-12-28",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.90 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.83 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -4595,7 +4595,7 @@
         "total_records": 15337,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.46,
+        "mean_value": 144.52,
         "percentile_5y": 0.757,
         "sparkline": [
           67.8,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 6.0,
-        "current_date": "2026-12-28",
+        "current_date": "2026-12-29",
         "total_records": 6,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6236,21 +6236,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 2.0,
-        "current_date": "2026-12-28",
-        "total_records": 61,
+        "current_value": 1.67,
+        "current_date": "2026-12-29",
+        "total_records": 60,
         "min_value": 0.33,
         "max_value": 5.67,
-        "mean_value": 2.1,
+        "mean_value": 2.2,
         "percentile_5y": 0.63,
         "sparkline": [
-          3.67,
-          3.33,
-          2.67,
-          3.33,
-          2.33,
-          3.0,
-          2.67,
           2.33,
           3.0,
           1.0,
@@ -6273,44 +6266,19 @@
           1.33,
           0.67,
           1.33,
-          2.0
+          2.0,
+          2.67,
+          2.0,
+          2.33,
+          2.0,
+          3.67,
+          4.0,
+          1.67
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-12-21T00:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-21T03:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-21T06:00",
-          "value": 1.0
-        },
-        {
-          "date": "2026-12-21T09:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-21T12:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-21T15:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-12-21T18:00",
-          "value": 2.0
-        },
-        {
-          "date": "2026-12-21T21:00",
-          "value": 1.33
-        },
         {
           "date": "2026-12-22T00:00",
           "value": 0.33
@@ -6522,13 +6490,41 @@
         {
           "date": "2026-12-28T12:00",
           "value": 2.0
+        },
+        {
+          "date": "2026-12-28T15:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-28T18:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-28T21:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-29T00:00",
+          "value": 2.0
+        },
+        {
+          "date": "2026-12-29T03:00",
+          "value": 3.67
+        },
+        {
+          "date": "2026-12-29T06:00",
+          "value": 4.0
+        },
+        {
+          "date": "2026-12-29T09:00",
+          "value": 1.67
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 5.7)",
-        "date": "2026-12-28",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 5.7)",
+        "date": "2026-12-29",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "TEMPESTA SOLARE MINORE (Kp=5.67): aurore boreali visibili, attivita solare moderata.",
@@ -6542,8 +6538,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 16 eventi nell'ultimo mese",
-        "date": "2026-12-28",
+        "title": "Attivita Sismica Significativa: 12 eventi nell'ultimo mese",
+        "date": "2026-12-29",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.4 - 274 km ESE of Attu Station, Alaska.",
