@@ -3,62 +3,62 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2026-12-30T13:59:33.920335+00:00",
+    "generated_at": "2026-12-31T14:15:58.458521+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
-    "effective_expected_years": 592.3,
-    "effective_expected_days": 216320,
-    "future_potential_lost_pct": 99.7,
-    "daily_delta_days_vs_norm": 8858
+    "effective_expected_years": 566.4,
+    "effective_expected_days": 206895,
+    "future_potential_lost_pct": 99.72,
+    "daily_delta_days_vs_norm": -567
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.00243115569851593,
-      "percentage_str": "0.243%",
-      "odds_str": "1 su 411",
-      "delta_vs_baseline": -9.90418541391147e-05,
+      "probability": 0.002536524075969826,
+      "percentage_str": "0.254%",
+      "odds_str": "1 su 394",
+      "delta_vs_baseline": 6.3265233147813404e-06,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.016791883550685616,
-      "percentage_str": "1.68%",
-      "odds_str": "1 su 60",
-      "delta_vs_baseline": -0.0005933604045715857,
+      "probability": 0.017517300922060497,
+      "percentage_str": "1.75%",
+      "odds_str": "1 su 57",
+      "delta_vs_baseline": 0.0001320569668032956,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.04796970092922559,
-      "percentage_str": "4.80%",
-      "odds_str": "1 su 21",
-      "delta_vs_baseline": -0.001718323063908067,
+      "probability": 0.05002700645984115,
+      "percentage_str": "5.00%",
+      "odds_str": "1 su 20",
+      "delta_vs_baseline": 0.00033898246670749366,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.1250909389873145,
-      "percentage_str": "12.51%",
+      "probability": 0.13032397449263045,
+      "percentage_str": "13.03%",
       "odds_str": "1 su 8",
-      "delta_vs_baseline": -0.0046945827685547226,
+      "delta_vs_baseline": 0.0005384527367612302,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.15471313991778213,
-      "percentage_str": "15.47%",
+      "probability": 0.16110226443540487,
+      "percentage_str": "16.11%",
       "odds_str": "1 su 6",
-      "delta_vs_baseline": -0.00599407169882249,
+      "delta_vs_baseline": 0.00039505281880025667,
       "risk_tier": "ELEVATO"
     }
   },
   "systemic_fragility": {
-    "multiplier": 0.933,
-    "vix_percentile": 0.278
+    "multiplier": 0.974,
+    "vix_percentile": 0.413
   },
   "categories_breakdown": {
     "nuclear_war": {
@@ -66,11 +66,11 @@
       "category_name": "Guerra Nucleare & Conflitti",
       "baseline_100y": 0.001,
       "modulator": 1.206,
-      "prob_1y": 4.2e-05,
+      "prob_1y": 4.4e-05,
       "prob_5y": 0.00013,
       "prob_10y": 0.00023,
-      "prob_50y": 0.0007,
-      "prob_100y": 0.0011,
+      "prob_50y": 0.0008,
+      "prob_100y": 0.0012,
       "percentile_driver": 0.757,
       "status_label": "TENSIONE"
     },
@@ -79,11 +79,11 @@
       "category_name": "Pandemie (Ingegnerizzate & Naturali)",
       "baseline_100y": 0.0334,
       "modulator": 0.95,
-      "prob_1y": 0.000592,
-      "prob_5y": 0.00296,
-      "prob_10y": 0.00889,
-      "prob_50y": 0.0237,
-      "prob_100y": 0.0296,
+      "prob_1y": 0.000618,
+      "prob_5y": 0.00309,
+      "prob_10y": 0.00927,
+      "prob_50y": 0.0247,
+      "prob_100y": 0.0309,
       "percentile_driver": 0.4,
       "status_label": "NORMALE"
     },
@@ -94,9 +94,9 @@
       "modulator": 1.098,
       "prob_1y": 2e-06,
       "prob_5y": 3e-05,
-      "prob_10y": 8e-05,
+      "prob_10y": 9e-05,
       "prob_50y": 0.0006,
-      "prob_100y": 0.001,
+      "prob_100y": 0.0011,
       "percentile_driver": 0.746,
       "status_label": "NORMALE"
     },
@@ -118,11 +118,11 @@
       "category_name": "Intelligenza Artificiale non Allineata",
       "baseline_100y": 0.1,
       "modulator": 1.06,
-      "prob_1y": 0.001484,
-      "prob_5y": 0.01187,
-      "prob_10y": 0.03463,
-      "prob_50y": 0.0841,
-      "prob_100y": 0.0989,
+      "prob_1y": 0.001549,
+      "prob_5y": 0.01239,
+      "prob_10y": 0.03613,
+      "prob_50y": 0.0877,
+      "prob_100y": 0.1032,
       "percentile_driver": 0.7,
       "status_label": "ACCELERAZIONE"
     },
@@ -131,11 +131,11 @@
       "category_name": "Altri Rischi Antropogenici Non Previsti",
       "baseline_100y": 0.0333,
       "modulator": 1.0,
-      "prob_1y": 0.000311,
-      "prob_5y": 0.00186,
-      "prob_10y": 0.00466,
-      "prob_50y": 0.0202,
-      "prob_100y": 0.0311,
+      "prob_1y": 0.000324,
+      "prob_5y": 0.00195,
+      "prob_10y": 0.00486,
+      "prob_50y": 0.0211,
+      "prob_100y": 0.0324,
       "percentile_driver": 0.5,
       "status_label": "COSTANTE"
     }
@@ -143,10 +143,6 @@
   "charts": {
     "systemic_fragility": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-31",
-          "value": 16.72
-        },
         {
           "date": "2025-08-01",
           "value": 20.38
@@ -1602,6 +1598,10 @@
         {
           "date": "2026-12-29",
           "value": 15.55
+        },
+        {
+          "date": "2026-12-30",
+          "value": 16.82
         }
       ]
     },
@@ -3070,10 +3070,6 @@
       ],
       "sea_ice_chart": [
         {
-          "date": "2025-12-30",
-          "value": 12.474
-        },
-        {
           "date": "2025-12-31",
           "value": 12.385
         },
@@ -4528,6 +4524,10 @@
         {
           "date": "2026-12-29",
           "value": 11.952
+        },
+        {
+          "date": "2026-12-30",
+          "value": 11.951
         }
       ]
     },
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-12-23T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-23T03:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-23T06:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-23T09:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-12-23T12:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-12-23T15:00",
-          "value": 4.67
-        },
-        {
-          "date": "2026-12-23T18:00",
-          "value": 3.67
-        },
-        {
-          "date": "2026-12-23T21:00",
-          "value": 4.33
-        },
-        {
           "date": "2026-12-24T00:00",
           "value": 4.33
         },
@@ -6236,6 +6204,38 @@
         {
           "date": "2026-12-30T09:00",
           "value": 4.0
+        },
+        {
+          "date": "2026-12-30T12:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-30T15:00",
+          "value": 3.67
+        },
+        {
+          "date": "2026-12-30T18:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-30T21:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-31T00:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-31T03:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-31T06:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-31T09:00",
+          "value": 3.67
         }
       ]
     }
@@ -6243,8 +6243,8 @@
   "news_feed": {
     "systemic_fragility": [
       {
-        "title": "Indice VIX a quota 15.55 (STABILITÀ FINANZIARIA)",
-        "date": "2026-12-29",
+        "title": "Indice VIX a quota 16.82 (STABILITÀ FINANZIARIA)",
+        "date": "2026-12-30",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "STABILITÀ FINANZIARIA: volatilità contenuta, assenza di shock sistemici immediati sulla liquidità globale.",
@@ -6276,7 +6276,7 @@
       },
       {
         "title": "Estensione ghiaccio marino artico: 11.95 milioni di kmq",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
         "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.95 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
@@ -6402,8 +6402,8 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 4.0 (Picco 5.7)",
-        "date": "2026-12-30",
+        "title": "Monitoraggio Clima Spaziale: Kp a 3.7 (Picco 5.7)",
+        "date": "2026-12-31",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "TEMPESTA SOLARE MINORE (Kp=5.67): aurore boreali visibili, attivita solare moderata.",
@@ -6417,8 +6417,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 10 eventi nell'ultimo mese",
-        "date": "2026-12-30",
+        "title": "Attivita Sismica Significativa: 9 eventi nell'ultimo mese",
+        "date": "2026-12-31",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.1 - East of Hokkaido, Japan.",
@@ -6458,5 +6458,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~216.320 giorni (~592 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.243%. 5y: 1.68%. 10y: 4.80%. 50y: 12.51%. 100y: 15.47%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~206.895 giorni (~566 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.254%. 5y: 1.75%. 10y: 5.00%. 50y: 13.03%. 100y: 16.11%."
 }

@@ -7,15 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 15.55,
-        "current_date": "2026-12-29",
-        "total_records": 9347,
+        "current_value": 16.82,
+        "current_date": "2026-12-30",
+        "total_records": 9348,
         "min_value": 11.86,
         "max_value": 52.33,
         "mean_value": 19.12,
-        "percentile_5y": 0.278,
+        "percentile_5y": 0.413,
         "sparkline": [
-          25.46,
           24.56,
           28.44,
           35.89,
@@ -44,16 +43,13 @@
           15.68,
           14.82,
           15.43,
-          15.55
+          15.55,
+          16.82
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-07-31",
-          "value": 16.72
-        },
         {
           "date": "2025-08-01",
           "value": 20.38
@@ -1509,13 +1505,17 @@
         {
           "date": "2026-12-29",
           "value": 15.55
+        },
+        {
+          "date": "2026-12-30",
+          "value": 16.82
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 15.55 (STABILITÀ FINANZIARIA)",
-        "date": "2026-12-29",
+        "title": "Indice VIX a quota 16.82 (STABILITÀ FINANZIARIA)",
+        "date": "2026-12-30",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "STABILITÀ FINANZIARIA: volatilità contenuta, assenza di shock sistemici immediati sulla liquidità globale.",
@@ -1583,14 +1583,13 @@
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
         "current_value": 11.95,
-        "current_date": "2026-12-29",
-        "total_records": 15946,
+        "current_date": "2026-12-30",
+        "total_records": 15947,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
         "percentile_5y": 0.494,
         "sparkline": [
-          9.8,
           10.04,
           10.12,
           10.14,
@@ -1619,6 +1618,7 @@
           11.8,
           11.9,
           11.83,
+          11.95,
           11.95
         ]
       }
@@ -3088,10 +3088,6 @@
       ],
       "sea_ice_chart": [
         {
-          "date": "2025-12-30",
-          "value": 12.474
-        },
-        {
           "date": "2025-12-31",
           "value": 12.385
         },
@@ -4546,6 +4542,10 @@
         {
           "date": "2026-12-29",
           "value": 11.952
+        },
+        {
+          "date": "2026-12-30",
+          "value": 11.951
         }
       ]
     },
@@ -4567,7 +4567,7 @@
       },
       {
         "title": "Estensione ghiaccio marino artico: 11.95 milioni di kmq",
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
         "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.95 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
@@ -4595,7 +4595,7 @@
         "total_records": 15337,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.52,
+        "mean_value": 144.56,
         "percentile_5y": 0.757,
         "sparkline": [
           67.8,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 6.0,
-        "current_date": "2026-12-30",
+        "current_date": "2026-12-31",
         "total_records": 6,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6236,22 +6236,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 4.0,
-        "current_date": "2026-12-30",
+        "current_value": 3.67,
+        "current_date": "2026-12-31",
         "total_records": 60,
         "min_value": 0.67,
         "max_value": 5.67,
-        "mean_value": 2.57,
+        "mean_value": 2.66,
         "percentile_5y": 0.63,
         "sparkline": [
-          2.33,
-          1.67,
-          1.33,
-          1.33,
-          1.33,
-          1.33,
-          1.0,
-          1.0,
           2.0,
           1.67,
           1.0,
@@ -6273,44 +6265,20 @@
           4.33,
           3.33,
           3.33,
-          4.0
+          4.0,
+          3.0,
+          3.67,
+          3.33,
+          2.67,
+          3.33,
+          3.33,
+          2.33,
+          3.67
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-12-23T00:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-23T03:00",
-          "value": 0.67
-        },
-        {
-          "date": "2026-12-23T06:00",
-          "value": 1.33
-        },
-        {
-          "date": "2026-12-23T09:00",
-          "value": 1.67
-        },
-        {
-          "date": "2026-12-23T12:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-12-23T15:00",
-          "value": 4.67
-        },
-        {
-          "date": "2026-12-23T18:00",
-          "value": 3.67
-        },
-        {
-          "date": "2026-12-23T21:00",
-          "value": 4.33
-        },
         {
           "date": "2026-12-24T00:00",
           "value": 4.33
@@ -6518,13 +6486,45 @@
         {
           "date": "2026-12-30T09:00",
           "value": 4.0
+        },
+        {
+          "date": "2026-12-30T12:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-30T15:00",
+          "value": 3.67
+        },
+        {
+          "date": "2026-12-30T18:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-30T21:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-31T00:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-31T03:00",
+          "value": 3.33
+        },
+        {
+          "date": "2026-12-31T06:00",
+          "value": 2.33
+        },
+        {
+          "date": "2026-12-31T09:00",
+          "value": 3.67
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 4.0 (Picco 5.7)",
-        "date": "2026-12-30",
+        "title": "Monitoraggio Clima Spaziale: Kp a 3.7 (Picco 5.7)",
+        "date": "2026-12-31",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "TEMPESTA SOLARE MINORE (Kp=5.67): aurore boreali visibili, attivita solare moderata.",
@@ -6538,8 +6538,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 10 eventi nell'ultimo mese",
-        "date": "2026-12-30",
+        "title": "Attivita Sismica Significativa: 9 eventi nell'ultimo mese",
+        "date": "2026-12-31",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.1 - East of Hokkaido, Japan.",
