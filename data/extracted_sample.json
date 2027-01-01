@@ -7,15 +7,14 @@
         "metric_id": "vix_index",
         "name": "CBOE Volatility Index (VIX)",
         "unit": "punti",
-        "current_value": 16.82,
-        "current_date": "2026-12-30",
-        "total_records": 9348,
+        "current_value": 17.69,
+        "current_date": "2026-12-31",
+        "total_records": 9349,
         "min_value": 11.86,
         "max_value": 52.33,
         "mean_value": 19.12,
-        "percentile_5y": 0.413,
+        "percentile_5y": 0.501,
         "sparkline": [
-          24.56,
           28.44,
           35.89,
           26.62,
@@ -44,16 +43,13 @@
           14.82,
           15.43,
           15.55,
-          16.82
+          16.82,
+          17.69
         ]
       }
     },
     "time_series": {
       "vix_daily_chart": [
-        {
-          "date": "2025-08-01",
-          "value": 20.38
-        },
         {
           "date": "2025-08-04",
           "value": 17.52
@@ -1509,13 +1505,17 @@
         {
           "date": "2026-12-30",
           "value": 16.82
+        },
+        {
+          "date": "2026-12-31",
+          "value": 17.69
         }
       ]
     },
     "news_items": [
       {
-        "title": "Indice VIX a quota 16.82 (STABILITÀ FINANZIARIA)",
-        "date": "2026-12-30",
+        "title": "Indice VIX a quota 17.69 (STABILITÀ FINANZIARIA)",
+        "date": "2026-12-31",
         "source": "CBOE Global Markets",
         "url": "https://www.cboe.com/tradable_products/vix/",
         "summary": "STABILITÀ FINANZIARIA: volatilità contenuta, assenza di shock sistemici immediati sulla liquidità globale.",
@@ -4595,7 +4595,7 @@
         "total_records": 15337,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.56,
+        "mean_value": 144.6,
         "percentile_5y": 0.757,
         "sparkline": [
           67.8,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 6.0,
-        "current_date": "2026-12-31",
+        "current_date": "2027-01-01",
         "total_records": 6,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6236,22 +6236,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 3.67,
-        "current_date": "2026-12-31",
+        "current_value": 2.0,
+        "current_date": "2027-01-01",
         "total_records": 60,
         "min_value": 0.67,
-        "max_value": 5.67,
-        "mean_value": 2.66,
-        "percentile_5y": 0.63,
+        "max_value": 4.33,
+        "mean_value": 2.38,
+        "percentile_5y": 0.481,
         "sparkline": [
-          2.0,
-          1.67,
-          1.0,
-          1.33,
-          0.67,
-          1.33,
-          2.0,
-          2.67,
           2.0,
           2.33,
           2.0,
@@ -6273,44 +6265,20 @@
           3.33,
           3.33,
           2.33,
-          3.67
+          3.67,
+          2.67,
+          3.67,
+          3.0,
+          2.33,
+          2.67,
+          2.67,
+          2.67,
+          2.0
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-12-24T00:00",
-          "value": 4.33
-        },
-        {
-          "date": "2026-12-24T03:00",
-          "value": 5.67
-        },
-        {
-          "date": "2026-12-24T06:00",
-          "value": 4.67
-        },
-        {
-          "date": "2026-12-24T09:00",
-          "value": 4.0
-        },
-        {
-          "date": "2026-12-24T12:00",
-          "value": 4.67
-        },
-        {
-          "date": "2026-12-24T15:00",
-          "value": 5.33
-        },
-        {
-          "date": "2026-12-24T18:00",
-          "value": 5.67
-        },
-        {
-          "date": "2026-12-24T21:00",
-          "value": 3.67
-        },
         {
           "date": "2026-12-25T00:00",
           "value": 3.33
@@ -6518,18 +6486,50 @@
         {
           "date": "2026-12-31T09:00",
           "value": 3.67
+        },
+        {
+          "date": "2026-12-31T12:00",
+          "value": 2.67
+        },
+        {
+          "date": "2026-12-31T15:00",
+          "value": 3.67
+        },
+        {
+          "date": "2026-12-31T18:00",
+          "value": 3.0
+        },
+        {
+          "date": "2026-12-31T21:00",
+          "value": 2.33
+        },
+        {
+          "date": "2027-01-01T00:00",
+          "value": 2.67
+        },
+        {
+          "date": "2027-01-01T03:00",
+          "value": 2.67
+        },
+        {
+          "date": "2027-01-01T06:00",
+          "value": 2.67
+        },
+        {
+          "date": "2027-01-01T09:00",
+          "value": 2.0
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 3.7 (Picco 5.7)",
-        "date": "2026-12-31",
+        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 4.3)",
+        "date": "2027-01-01",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
-        "summary": "TEMPESTA SOLARE MINORE (Kp=5.67): aurore boreali visibili, attivita solare moderata.",
+        "summary": "CLIMA SPAZIALE QUIETO (Kp=4.33): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
         "category": "Rischi Naturali e Cosmici",
-        "severity": 2,
+        "severity": 1,
         "tags": [
           "Spazio",
           "Sole",
@@ -6538,8 +6538,8 @@
         ]
       },
       {
-        "title": "Attivita Sismica Significativa: 9 eventi nell'ultimo mese",
-        "date": "2026-12-31",
+        "title": "Attivita Sismica Significativa: 7 eventi nell'ultimo mese",
+        "date": "2027-01-01",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.1 - East of Hokkaido, Japan.",
