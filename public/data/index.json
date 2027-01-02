@@ -3,56 +3,56 @@
     "title": "Extinction Risk Watch",
     "subtitle": "Quantificazione del Rischio di Estinzione Umana e Monitoraggio in Tempo Reale",
     "version": "1.0.0",
-    "generated_at": "2027-01-01T14:48:59.785034+00:00",
+    "generated_at": "2027-01-02T13:26:56.483253+00:00",
     "status": "LIVE"
   },
   "hero_lifespan": {
     "biological_baseline_years": 200000.0,
     "biological_baseline_days": 73050000,
     "effective_expected_years": 550.8,
-    "effective_expected_days": 201166,
+    "effective_expected_days": 201172,
     "future_potential_lost_pct": 99.72,
-    "daily_delta_days_vs_norm": -6296
+    "daily_delta_days_vs_norm": -6290
   },
   "horizons": {
     "1_year": {
       "horizon_years": 1,
-      "probability": 0.0026051607606047966,
+      "probability": 0.0026051487882498003,
       "percentage_str": "0.261%",
       "odds_str": "1 su 384",
-      "delta_vs_baseline": 7.496320794975198e-05,
+      "delta_vs_baseline": 7.49512355947557e-05,
       "risk_tier": "ELEVATO"
     },
     "5_years": {
       "horizon_years": 5,
-      "probability": 0.01798981403461075,
+      "probability": 0.01798966668484503,
       "percentage_str": "1.80%",
       "odds_str": "1 su 56",
-      "delta_vs_baseline": 0.0006045700793535502,
+      "delta_vs_baseline": 0.0006044227295878279,
       "risk_tier": "ELEVATO"
     },
     "10_years": {
       "horizon_years": 10,
-      "probability": 0.05136658586856335,
+      "probability": 0.051366130347881955,
       "percentage_str": "5.14%",
       "odds_str": "1 su 19",
-      "delta_vs_baseline": 0.001678561875429696,
+      "delta_vs_baseline": 0.0016781063547482988,
       "risk_tier": "ELEVATO"
     },
     "50_years": {
       "horizon_years": 50,
-      "probability": 0.13372468742529486,
+      "probability": 0.13372156584072603,
       "percentage_str": "13.37%",
       "odds_str": "1 su 7",
-      "delta_vs_baseline": 0.003939165669425648,
+      "delta_vs_baseline": 0.003936044084856816,
       "risk_tier": "ELEVATO"
     },
     "100_years": {
       "horizon_years": 100,
-      "probability": 0.16524922564583988,
+      "probability": 0.16524421012794477,
       "percentage_str": "16.52%",
       "odds_str": "1 su 6",
-      "delta_vs_baseline": 0.004542014029235264,
+      "delta_vs_baseline": 0.004536998511340151,
       "risk_tier": "ELEVATO"
     }
   },
@@ -91,13 +91,13 @@
       "category_id": "climate",
       "category_name": "Collasso Climatico ed Ecosistemico",
       "baseline_100y": 0.001,
-      "modulator": 1.098,
+      "modulator": 1.092,
       "prob_1y": 2e-06,
       "prob_5y": 3e-05,
       "prob_10y": 9e-05,
       "prob_50y": 0.0007,
       "prob_100y": 0.0011,
-      "percentile_driver": 0.746,
+      "percentile_driver": 0.731,
       "status_label": "NORMALE"
     },
     "cosmic": {
@@ -3070,14 +3070,6 @@
       ],
       "sea_ice_chart": [
         {
-          "date": "2025-12-31",
-          "value": 12.385
-        },
-        {
-          "date": "2026-01-01",
-          "value": 12.368
-        },
-        {
           "date": "2026-01-02",
           "value": 12.478
         },
@@ -4528,6 +4520,14 @@
         {
           "date": "2026-12-30",
           "value": 11.951
+        },
+        {
+          "date": "2026-12-31",
+          "value": 12.172
+        },
+        {
+          "date": "2027-01-01",
+          "value": 12.28
         }
       ]
     },
@@ -5998,38 +5998,6 @@
     "cosmic_natural_hazards": {
       "kp_hourly_chart": [
         {
-          "date": "2026-12-25T00:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-12-25T03:00",
-          "value": 2.67
-        },
-        {
-          "date": "2026-12-25T06:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-12-25T09:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-25T12:00",
-          "value": 3.0
-        },
-        {
-          "date": "2026-12-25T15:00",
-          "value": 2.67
-        },
-        {
-          "date": "2026-12-25T18:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-25T21:00",
-          "value": 3.0
-        },
-        {
           "date": "2026-12-26T00:00",
           "value": 1.0
         },
@@ -6236,6 +6204,38 @@
         {
           "date": "2027-01-01T09:00",
           "value": 2.0
+        },
+        {
+          "date": "2027-01-01T12:00",
+          "value": 2.0
+        },
+        {
+          "date": "2027-01-01T15:00",
+          "value": 3.33
+        },
+        {
+          "date": "2027-01-01T18:00",
+          "value": 4.0
+        },
+        {
+          "date": "2027-01-01T21:00",
+          "value": 3.33
+        },
+        {
+          "date": "2027-01-02T00:00",
+          "value": 3.33
+        },
+        {
+          "date": "2027-01-02T03:00",
+          "value": 2.0
+        },
+        {
+          "date": "2027-01-02T06:00",
+          "value": 2.0
+        },
+        {
+          "date": "2027-01-02T09:00",
+          "value": 1.67
         }
       ]
     }
@@ -6275,11 +6275,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 11.95 milioni di kmq",
-        "date": "2026-12-30",
+        "title": "Estensione ghiaccio marino artico: 12.28 milioni di kmq",
+        "date": "2027-01-01",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.95 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 12.28 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -6402,8 +6402,8 @@
     ],
     "cosmic_natural_hazards": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 4.3)",
-        "date": "2027-01-01",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 4.3)",
+        "date": "2027-01-02",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=4.33): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6418,7 +6418,7 @@
       },
       {
         "title": "Attivita Sismica Significativa: 7 eventi nell'ultimo mese",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.1 - East of Hokkaido, Japan.",
@@ -6458,5 +6458,5 @@
       "url": "https://theprecipice.com/"
     }
   ],
-  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~201.166 giorni (~551 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.261%. 5y: 1.80%. 10y: 5.14%. 50y: 13.37%. 100y: 16.52%."
+  "verdict": "Aspettativa biologica naturale della specie: ~200.000 anni (~73.050.000 giorni). Al tasso di rischio antropogenico attuale. l'aspettativa di vita residua e compressa a ~201.172 giorni (~551 anni). con un'erosione del 99.7% del futuro potenziale naturale della specie umana. Probabilita di estinzione sui 5 orizzonti: 1y: 0.261%. 5y: 1.80%. 10y: 5.14%. 50y: 13.37%. 100y: 16.52%."
 }

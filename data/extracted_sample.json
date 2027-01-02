@@ -1582,16 +1582,14 @@
         "metric_id": "arctic_sea_ice",
         "name": "Estensione Calotta Glaciale Artica",
         "unit": "milioni kmq",
-        "current_value": 11.95,
-        "current_date": "2026-12-30",
-        "total_records": 15947,
+        "current_value": 12.28,
+        "current_date": "2027-01-01",
+        "total_records": 15949,
         "min_value": 3.34,
         "max_value": 16.64,
         "mean_value": 11.15,
-        "percentile_5y": 0.494,
+        "percentile_5y": 0.464,
         "sparkline": [
-          10.04,
-          10.12,
           10.14,
           10.14,
           10.11,
@@ -1619,7 +1617,9 @@
           11.9,
           11.83,
           11.95,
-          11.95
+          11.95,
+          12.17,
+          12.28
         ]
       }
     },
@@ -3088,14 +3088,6 @@
       ],
       "sea_ice_chart": [
         {
-          "date": "2025-12-31",
-          "value": 12.385
-        },
-        {
-          "date": "2026-01-01",
-          "value": 12.368
-        },
-        {
           "date": "2026-01-02",
           "value": 12.478
         },
@@ -4546,6 +4538,14 @@
         {
           "date": "2026-12-30",
           "value": 11.951
+        },
+        {
+          "date": "2026-12-31",
+          "value": 12.172
+        },
+        {
+          "date": "2027-01-01",
+          "value": 12.28
         }
       ]
     },
@@ -4566,11 +4566,11 @@
         ]
       },
       {
-        "title": "Estensione ghiaccio marino artico: 11.95 milioni di kmq",
-        "date": "2026-12-30",
+        "title": "Estensione ghiaccio marino artico: 12.28 milioni di kmq",
+        "date": "2027-01-01",
         "source": "National Snow and Ice Data Center (NSIDC)",
         "url": "https://nsidc.org/arcticseaicenews/",
-        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 11.95 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
+        "summary": "La copertura glaciale nell'emisfero settentrionale si attesta a 12.28 milioni di kmq. Il monitoraggio satellitare traccia i minimi stagionali e l'avanzamento verso il tipping point dell'Artico privo di ghiacci estivi.",
         "category": "Clima e Ambiente",
         "severity": 2,
         "tags": [
@@ -4595,7 +4595,7 @@
         "total_records": 15337,
         "min_value": 0.0,
         "max_value": 540.83,
-        "mean_value": 144.6,
+        "mean_value": 144.66,
         "percentile_5y": 0.757,
         "sparkline": [
           67.8,
@@ -6123,7 +6123,7 @@
         "name": "Indice di Allerta Epidemica Globale",
         "unit": "notifiche attive",
         "current_value": 6.0,
-        "current_date": "2027-01-01",
+        "current_date": "2027-01-02",
         "total_records": 6,
         "min_value": 0.0,
         "max_value": 20.0,
@@ -6236,22 +6236,14 @@
         "metric_id": "solar_kp_index",
         "name": "Indice Geomagnetico Planetario Kp (Tempeste Solari)",
         "unit": "scala Kp (0-9)",
-        "current_value": 2.0,
-        "current_date": "2027-01-01",
+        "current_value": 1.67,
+        "current_date": "2027-01-02",
         "total_records": 60,
         "min_value": 0.67,
         "max_value": 4.33,
-        "mean_value": 2.38,
+        "mean_value": 2.37,
         "percentile_5y": 0.481,
         "sparkline": [
-          2.0,
-          2.33,
-          2.0,
-          3.67,
-          4.0,
-          1.67,
-          2.33,
-          3.0,
           3.0,
           4.0,
           4.33,
@@ -6273,44 +6265,20 @@
           2.67,
           2.67,
           2.67,
-          2.0
+          2.0,
+          2.0,
+          3.33,
+          4.0,
+          3.33,
+          3.33,
+          2.0,
+          2.0,
+          1.67
         ]
       }
     },
     "time_series": {
       "kp_hourly_chart": [
-        {
-          "date": "2026-12-25T00:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-12-25T03:00",
-          "value": 2.67
-        },
-        {
-          "date": "2026-12-25T06:00",
-          "value": 3.33
-        },
-        {
-          "date": "2026-12-25T09:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-25T12:00",
-          "value": 3.0
-        },
-        {
-          "date": "2026-12-25T15:00",
-          "value": 2.67
-        },
-        {
-          "date": "2026-12-25T18:00",
-          "value": 2.33
-        },
-        {
-          "date": "2026-12-25T21:00",
-          "value": 3.0
-        },
         {
           "date": "2026-12-26T00:00",
           "value": 1.0
@@ -6518,13 +6486,45 @@
         {
           "date": "2027-01-01T09:00",
           "value": 2.0
+        },
+        {
+          "date": "2027-01-01T12:00",
+          "value": 2.0
+        },
+        {
+          "date": "2027-01-01T15:00",
+          "value": 3.33
+        },
+        {
+          "date": "2027-01-01T18:00",
+          "value": 4.0
+        },
+        {
+          "date": "2027-01-01T21:00",
+          "value": 3.33
+        },
+        {
+          "date": "2027-01-02T00:00",
+          "value": 3.33
+        },
+        {
+          "date": "2027-01-02T03:00",
+          "value": 2.0
+        },
+        {
+          "date": "2027-01-02T06:00",
+          "value": 2.0
+        },
+        {
+          "date": "2027-01-02T09:00",
+          "value": 1.67
         }
       ]
     },
     "news_items": [
       {
-        "title": "Monitoraggio Clima Spaziale: Kp a 2.0 (Picco 4.3)",
-        "date": "2027-01-01",
+        "title": "Monitoraggio Clima Spaziale: Kp a 1.7 (Picco 4.3)",
+        "date": "2027-01-02",
         "source": "NOAA Space Weather Prediction Center",
         "url": "https://www.swpc.noaa.gov/",
         "summary": "CLIMA SPAZIALE QUIETO (Kp=4.33): nessun rischio immediato da brillamenti o tempeste geomagnetiche.",
@@ -6539,7 +6539,7 @@
       },
       {
         "title": "Attivita Sismica Significativa: 7 eventi nell'ultimo mese",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "source": "USGS Earthquake Hazards Program",
         "url": "https://earthquake.usgs.gov/",
         "summary": "Eventi tellurici globali maggiori registrati dai sismografi planetari. Evento di rilievo: M 7.1 - East of Hokkaido, Japan.",
